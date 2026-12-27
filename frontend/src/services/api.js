@@ -3,6 +3,16 @@
 
 const TOKEN_KEY = 'smart_farmer_token';
 
+// Optional absolute backend origin for decoupled hosting (e.g. GitHub Pages frontend + API server).
+// When empty (the default) requests go to the same origin that served the app.
+export const API_ORIGIN = String(import.meta.env.VITE_API_BASE_URL || '').replace(/\/+$/, '');
+
+/** Turn a server-relative path (e.g. /uploads/photo.jpg) into a URL the browser can load. */
+export function assetUrl(path) {
+  if (!path || /^https?:\/\//i.test(path) || path.startsWith('data:') || path.startsWith('blob:')) return path;
+  return `${API_ORIGIN}${path.startsWith('/') ? path : `/${path}`}`;
+}
+
 export class ApiError extends Error {
   constructor(message, status = 0, detail = null) {
     super(message);
@@ -72,7 +82,8 @@ export function formatApiError(detail, fallback = 'Something went wrong. Please 
  * @param {{method?: string, body?: any, headers?: object, token?: string|null, signal?: AbortSignal}} opts
  */
 export async function api(path, { method = 'GET', body, headers = {}, token, signal } = {}) {
-  const url = path.startsWith('/api') || path.startsWith('http') ? path : `/api${path}`;
+  const apiPath = path.startsWith('/api') || path.startsWith('http') ? path : `/api${path}`;
+  const url = path.startsWith('http') ? path : `${API_ORIGIN}${apiPath}`;
   const h = { Accept: 'application/json', ...headers };
   const usingStoredToken = token === undefined;
   const authToken = usingStoredToken ? getToken() : token;

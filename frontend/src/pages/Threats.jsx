@@ -7,7 +7,7 @@ import {
 } from 'lucide-react';
 import { useApi, useDebounced } from '../hooks/useApi';
 import { useToast } from '../context/ToastContext';
-import { apiDelete, apiPost } from '../services/api';
+import { apiDelete, apiPost, assetUrl } from '../services/api';
 import {
   dateShort, dateTime, num, riskTone, severityTone, titleCase, todayISO,
 } from '../utils/format';
@@ -413,8 +413,8 @@ function PhotoResult({ result }) {
   return (
     <Card tone="white" className={unavailable ? 'border-ochre/30' : 'border-moss/25'}>
       <div className="flex flex-col gap-4 sm:flex-row">
-        <a href={result.url} target="_blank" rel="noreferrer" className="block h-36 w-full shrink-0 overflow-hidden rounded-2xl border border-coffee-200 bg-cream-100 sm:w-44" title="Open the uploaded photo">
-          <img src={result.url} alt={result.original_name || 'Uploaded crop photo'} className="h-full w-full object-cover" />
+        <a href={assetUrl(result.url)} target="_blank" rel="noreferrer" className="block h-36 w-full shrink-0 overflow-hidden rounded-2xl border border-coffee-200 bg-cream-100 sm:w-44" title="Open the uploaded photo">
+          <img src={assetUrl(result.url)} alt={result.original_name || 'Uploaded crop photo'} className="h-full w-full object-cover" />
         </a>
         <div className="min-w-0 flex-1">
           <div className="flex flex-wrap items-center gap-2">
@@ -446,7 +446,7 @@ function PhotoResult({ result }) {
             </p>
           )}
           <div className="mt-3 flex flex-wrap gap-2">
-            <Button href={result.url} target="_blank" rel="noreferrer" variant="outline" size="xs" icon={ExternalLink}>Open full photo</Button>
+            <Button href={assetUrl(result.url)} target="_blank" rel="noreferrer" variant="outline" size="xs" icon={ExternalLink}>Open full photo</Button>
             <Button to={`/tracking${result.farmer_crop_id ? `/${result.farmer_crop_id}` : ''}`} variant="ghost" size="xs" icon={Activity}>Log in Progress Tracking</Button>
           </div>
         </div>
@@ -698,8 +698,8 @@ function LeafPhotos() {
               const cropName = cropList.find((c) => c.id === img.farmer_crop_id)?.name;
               return (
                 <Card key={img.id} tone="beige" padded={false} className="overflow-hidden">
-                  <a href={img.url} target="_blank" rel="noreferrer" className="block h-44 w-full overflow-hidden bg-cream-100" title="Open full photo">
-                    <img src={img.url} alt={img.original_name || 'Crop photo'} loading="lazy" className="h-full w-full object-cover transition duration-500 hover:scale-[1.03]" />
+                  <a href={assetUrl(img.url)} target="_blank" rel="noreferrer" className="block h-44 w-full overflow-hidden bg-cream-100" title="Open full photo">
+                    <img src={assetUrl(img.url)} alt={img.original_name || 'Crop photo'} loading="lazy" className="h-full w-full object-cover transition duration-500 hover:scale-[1.03]" />
                   </a>
                   <div className="p-4">
                     <div className="flex items-start justify-between gap-2">
@@ -717,7 +717,7 @@ function LeafPhotos() {
                       <p className="mt-2.5 text-xs leading-relaxed text-ink-soft">Saved with no automated diagnosis. {img.advisory ? img.advisory.slice(0, 150) : ''}</p>
                     )}
                     <div className="mt-3 flex items-center justify-between gap-2">
-                      <Button href={img.url} target="_blank" rel="noreferrer" size="xs" variant="outline" icon={Eye}>View</Button>
+                      <Button href={assetUrl(img.url)} target="_blank" rel="noreferrer" size="xs" variant="outline" icon={Eye}>View</Button>
                       <Button size="xs" variant="danger" icon={Trash2} onClick={() => setToDelete(img)} aria-label={`Delete photo ${img.original_name || ''}`}>Delete</Button>
                     </div>
                   </div>

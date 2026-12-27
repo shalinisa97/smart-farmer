@@ -6,7 +6,7 @@ import {
 } from 'lucide-react';
 import { useApi } from '../hooks/useApi';
 import { useToast } from '../context/ToastContext';
-import { apiDelete, apiPatch, apiPost, qs } from '../services/api';
+import { apiDelete, apiPatch, apiPost, assetUrl, qs } from '../services/api';
 import { dateTime, relativeTime, severityTone, titleCase } from '../utils/format';
 import {
   Badge, Button, Card, ConfirmDialog, EmptyState, ErrorState, InfoNote, LoadingState, PageHeader,
@@ -49,7 +49,7 @@ function linkTarget(link) {
   const raw = String(link).trim();
   if (!raw) return null;
   if (/^https?:\/\//i.test(raw) || raw.startsWith('/uploads/') || raw.startsWith('/api/')) {
-    return { kind: 'external', href: raw };
+    return { kind: 'external', href: assetUrl(raw) };
   }
   return { kind: 'internal', to: raw };
 }

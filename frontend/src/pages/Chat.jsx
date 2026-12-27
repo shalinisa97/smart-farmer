@@ -6,7 +6,7 @@ import {
 } from 'lucide-react';
 import { useApi } from '../hooks/useApi';
 import { useToast } from '../context/ToastContext';
-import { apiDelete, apiGet, apiPost, qs } from '../services/api';
+import { apiDelete, apiGet, apiPost, assetUrl, qs } from '../services/api';
 import { dateTime, relativeTime, titleCase } from '../utils/format';
 import Markdown from '../components/app/Markdown';
 import {
@@ -23,7 +23,7 @@ function sourceTarget(url) {
   const raw = String(url).trim();
   if (!raw) return null;
   if (/^https?:\/\//i.test(raw)) return { kind: 'external', href: raw };
-  if (raw.startsWith('/uploads/') || raw.startsWith('/api/')) return { kind: 'external', href: raw };
+  if (raw.startsWith('/uploads/') || raw.startsWith('/api/')) return { kind: 'external', href: assetUrl(raw) };
 
   const hashIdx = raw.indexOf('#');
   const hash = hashIdx >= 0 ? raw.slice(hashIdx) : '';
