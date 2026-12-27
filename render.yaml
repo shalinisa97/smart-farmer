@@ -21,9 +21,6 @@ services:
         value: "true"
       - key: WEATHER_LIVE_ENABLED
         value: "true"
-      # Market prices fall back to the clearly-labelled demonstration dataset until a key is provided.
-      - key: DATA_GOV_API_KEY
-        sync: false
-      # Optional LLM phrasing for the assistant (retrieval engine works without it).
-      - key: LLM_API_KEY
-        sync: false
+      # Optional: set DATA_GOV_API_KEY (live mandi prices) and LLM_API_KEY (LLM phrasing)
+      # manually in the Render Dashboard → Environment tab after the first deploy.
+      # Without them the app uses the clearly-labelled demo market data and retrieval assistant.

@@ -1,5 +1,7 @@
 # Smart Farmer — From Seed Selection to Smart Selling
 
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/shalinisa97/smart-farmer)
+
 An end-to-end, farmer-first decision-support web app: pick a crop, follow a stage-wise guide, watch weather and crop threats, track field progress, understand mandi prices, compare markets after real transport costs, estimate profit, and ask an agriculture-only assistant.
 
 > **Decision support, not a guarantee.** Every estimate (yield, price, profit, forecast, threat risk) is clearly labelled, and the app advises confirming field decisions with a KVK or agriculture officer. It does not give pesticide product names or chemical doses.
@@ -27,10 +29,10 @@ The repo is at **https://github.com/shalinisa97/smart-farmer** and already conta
 
 ### Option A — Render Blueprint (free, recommended)
 
-1. Sign in at https://dashboard.render.com (connect the GitHub account that owns `shalinisa97/smart-farmer`).
-2. Choose **New → Blueprint**, connect the `shalinisa97/smart-farmer` repository and click **Deploy Blueprint**.
+1. Open the one-click deploy link: **https://render.com/deploy?repo=https://github.com/shalinisa97/smart-farmer** (or sign in at https://dashboard.render.com and choose **New → Blueprint**, then connect `shalinisa97/smart-farmer`).
+2. Authorize Render's GitHub app if asked, review the plan, and click **Deploy Blueprint**.
 3. Render reads `render.yaml`: one free Python web service (`smart-farmer`, region Singapore), build `pip install -r backend/requirements.txt`, start `uvicorn backend.main:app --host 0.0.0.0 --port $PORT`, health check `/api/health`, auto-deploy on every push to `main`.
-4. When prompted (or later under **Environment**), set `DATA_GOV_API_KEY` and `LLM_API_KEY` only if you want live mandi prices / LLM phrasing; leave them empty to use the labelled fallbacks. `SECRET_KEY` is generated automatically.
+4. No secrets are required to deploy: `SECRET_KEY` is generated automatically, and the app starts with clearly-labelled demo market data and the retrieval-engine assistant. Later, under the service's **Environment** tab, you can optionally add `DATA_GOV_API_KEY` (live mandi prices) and `LLM_API_KEY` (LLM phrasing).
 5. Open the service's `onrender.com` URL and sign in with the demo account.
 
 Notes: the Render free plan spins down after idle time and wakes on the next request; the local SQLite database is ephemeral on Render and resets to the seeded state whenever the service is redeployed or restarted.
