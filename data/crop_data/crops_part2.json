@@ -1,0 +1,622 @@
+[
+  {
+    "slug": "groundnut",
+    "name": "Groundnut (Peanut)",
+    "local_names": ["Moongphali", "Shengdana", "Verkadalai", "Palli"],
+    "category": "Oilseed",
+    "commodity": "Groundnut",
+    "default_variety": "Pod",
+    "image": "/images/crops/groundnut.jpg",
+    "description": "An oilseed and food legume grown for pods and oil. It fixes nitrogen and performs best on light, well-drained soils.",
+    "soil_types": ["sandy_loam", "red", "loamy", "black"],
+    "ph_min": 6.0, "ph_max": 7.5,
+    "temp_min_c": 22, "temp_max_c": 33,
+    "rainfall_min_mm": 500, "rainfall_max_mm": 800,
+    "water_requirement": "medium",
+    "irrigation_critical": ["Flowering", "Pegging", "Pod development"],
+    "duration_min_days": 100, "duration_max_days": 130,
+    "seasons": ["kharif", "rabi", "zaid"],
+    "sowing_window": "June–July (kharif); November (rabi, irrigated); January–February (zaid)",
+    "harvest_window": "October–November (kharif); March–April (rabi); May–June (zaid)",
+    "input_cost_min": 16000, "input_cost_max": 25000,
+    "yield_min": 8, "yield_max": 12,
+    "yield_note": "Groundnut pods in quintals per acre under good management; rainfed crops may yield 5–8 q/acre.",
+    "risks": ["Pegging failure and poor pod set if soil dries at flowering", "Leaf spot and rust in humid weather", "White grub and termites in light soils; aflatoxin risk if pods dry on wet soil"],
+    "states": ["Gujarat", "Rajasthan", "Tamil Nadu", "Andhra Pradesh", "Karnataka", "Maharashtra", "Madhya Pradesh", "Telangana", "Punjab", "Haryana"],
+    "npk_note": "Typical guidance (per acre): N 8–10 kg, P2O5 20–24 kg, K2O 12–16 kg, plus Rhizobium and PSB seed treatment. Apply gypsum 80–100 kg per acre at flowering/pegging for calcium and sulphur.",
+    "seed_rate": "Bold kernels: 30–35 kg per acre for kharif; 35–40 kg for rabi/summer. Use seed kernels with intact skin.",
+    "spacing": "30 cm between rows and 10 cm between plants; 5 cm deep.",
+    "varieties": ["TG-37A / TG-37A-derived types (Gujarat, Rajasthan)", "Groundnut JL-24 / JL-501 (central and peninsular India)", "K-1812 / HNG-10 (Rajasthan, Haryana)", "CO-7 / VRI-2 (Tamil Nadu)", "Kadiri Lepakshi / Dharani (Andhra Pradesh)"],
+    "stages": [
+      {"name": "Land preparation & seed", "start_day": -12, "end_day": -1, "tasks": [
+        {"title": "Plough and harrow to a friable, well-drained seedbed", "category": "land_preparation", "offset_days": -8, "description": "Groundnut pods need loose soil with plenty of calcium and air."},
+        {"title": "Shell pods, select bold kernels and treat seed", "category": "sowing", "offset_days": -2, "description": "Treat kernels with Rhizobium + PSB and a bio-fungicide as per label. Do not bruise the skin."}
+      ]},
+      {"name": "Sowing & germination", "start_day": 0, "end_day": 12, "tasks": [
+        {"title": "Sow kernels at 5 cm depth in rows 30 cm apart", "category": "sowing", "offset_days": 0, "description": "Sow after good rain in kharif, or irrigate after sowing in rabi/zaid."},
+        {"title": "Check gaps and light irrigation if soil is dry", "category": "general", "offset_days": 5, "description": "Maintain plant stand of about 10 cm between plants."}
+      ]},
+      {"name": "Vegetative growth & pegging", "start_day": 13, "end_day": 45, "tasks": [
+        {"title": "First weeding and earthing up at 20–25 days", "category": "weed", "offset_days": 22, "description": "Keep the root zone weed-free; light earthing up helps peg penetration."},
+        {"title": "Apply gypsum at flowering/pegging stage", "category": "nutrient", "offset_days": 32, "description": "Apply 80–100 kg gypsum per acre when flowers appear, then give light irrigation."},
+        {"title": "Scout for leaf miner, thrips and white grub", "category": "pest", "offset_days": 36, "description": "Check young leaves for silvery mines and roots for white grubs."}
+      ]},
+      {"name": "Flowering & pod development", "start_day": 46, "end_day": 75, "tasks": [
+        {"title": "Keep soil moist at pegging and pod development", "category": "irrigation", "offset_days": 52, "description": "Do not let the top soil dry during pegging — pods will not set."},
+        {"title": "Scout for early/late leaf spot and rust", "category": "disease", "offset_days": 60, "description": "Look for brown spots with yellow halos or orange-brown pustules on leaves."}
+      ]},
+      {"name": "Pod filling & maturity", "start_day": 76, "end_day": 105, "tasks": [
+        {"title": "Irrigate at pod filling if soil is dry", "category": "irrigation", "offset_days": 82, "description": "Avoid heavy irrigation late in the season, which may rot pods."},
+        {"title": "Check pod maturity by opening a few pods", "category": "harvest", "offset_days": 98, "description": "Pods are mature when the inner shell shows dark veins and kernels are pinkish."}
+      ]},
+      {"name": "Harvest, drying & sale", "start_day": 106, "end_day": 130, "tasks": [
+        {"title": "Lift plants when leaves yellow and pods are mature", "category": "harvest", "offset_days": 100, "description": "Lift with a spade or harrow in dry weather to avoid leaving pods in the soil."},
+        {"title": "Dry pods to 8–9% seed moisture", "category": "post_harvest", "offset_days": 108, "description": "Dry on clean tarpaulin, never on damp soil, to prevent aflatoxin. Turn pods daily."},
+        {"title": "Compare mandi prices and plan your sale", "category": "market", "offset_days": 114, "description": "Groundnut pod prices vary by size, moisture and oil content."}
+      ]}
+    ],
+    "guide": {
+      "introduction": "Groundnut (peanut) is an oilseed and food legume grown for its pods and oil. It fixes nitrogen and yields best on light, well-drained soils where the pegs can enter the soil easily.",
+      "suitable_varieties": "TG-37A and similar types for Gujarat and Rajasthan, JL-24 and JL-501 for central and peninsular India, K-1812 for the north, CO-7 or VRI-2 for Tamil Nadu and Kadiri Lepakshi or Dharani for Andhra Pradesh. Choose a variety suited to your season — kharif and rabi types differ.",
+      "soil_preparation": "Groundnut does best on sandy loam, red loam, loamy and well-drained black soils with pH 6.0–7.5. Calcium is important for pod filling — add gypsum if your soil test shows low calcium.",
+      "land_preparation": "Plough once and harrow twice to get a loose, friable seedbed. Remove weeds and crop residue. In black soils, shallow tillage is enough to avoid bringing up saline sub-soil.",
+      "seed_selection": "Use bold, healthy kernels from certified seed with intact skin. Hand-shell 10–15 days before sowing and store in cloth bags. Old or bruised seed gives poor germination.",
+      "seed_treatment": "Treat kernels with Rhizobium and PSB biofertilisers and a bio-fungicide as per label. Where termites or white grubs are common, ask your KVK about appropriate preventive seed treatment.",
+      "sowing_method": "Sow at 5 cm depth in rows 30 cm apart and 10 cm between plants. In kharif, sow after steady rain so the soil stays moist for pegging. In rabi and zaid, sow with irrigation.",
+      "spacing": "30 cm between rows and 10 cm between plants. Sowing too deep delays emergence; sowing too shallow dries the seed.",
+      "irrigation_schedule": "Groundnut needs moisture at flowering, pegging and pod development. Give protective irrigations at these stages if rainfall fails. Avoid waterlogging and heavy late irrigation.",
+      "nutrient_management": "Apply a soil-test-based dose — typical per acre: N 8–10 kg, P2O5 20–24 kg and K2O 12–16 kg. Apply 80–100 kg gypsum per acre at flowering or pegging for calcium and sulphur.",
+      "fertilizer_guidance": "Place the basal dose at sowing, below and slightly away from seed. Apply gypsum in a band near the plant base at flowering and follow with a light irrigation so it dissolves. Avoid excess nitrogen, which reduces pod set.",
+      "weed_management": "Weed at 20–25 days and again at 40–45 days. Earthing up lightly at the first weeding helps pegs enter the soil. A pre-emergence herbicide may be used per label if labour is short.",
+      "pest_management": "Leaf miner, thrips, jassids, white grub and termites are common. Use light traps, conserve natural enemies, and destroy white-grub adults during summer ploughing. Apply recommended products only when damage crosses local thresholds and always per label.",
+      "disease_prevention": "Early and late leaf spot, rust, stem rot and collar rot are important. Use certified seed, rotate with cereals, remove infected debris, and avoid waterlogging. Dry pods quickly to prevent aflatoxin, which is a serious quality and safety issue.",
+      "growth_stages": "Germination (0–10 days) → vegetative growth (10–30 days) → flowering and pegging (30–50 days) → pod development (50–85 days) → maturity (90–120 days) → harvest (100–130 days).",
+      "harvesting_methods": "Harvest when leaves yellow, pods are mature and the inner shell shows dark veins. Lift with a spade or harrow in dry weather. Shake off soil and keep pods on tarpaulin.",
+      "post_harvest_handling": "Dry pods in the sun on clean tarpaulin until seed moisture is about 8–9%. Avoid piling wet pods, which promotes mould and aflatoxin. Strip pods only after drying.",
+      "storage": "Store dried pods in dry, ventilated bags or hermetic bags. Kernels store less well than pods — shell only when needed for sale or sowing. Keep stores dry and rodent-free.",
+      "selling_guidance": "Prices depend on pod size, moisture and oil content. Compare mandi modal prices and check whether shelling adds value in your market. Clean, well-dried pods with low foreign matter fetch a better price."
+    }
+  },
+  {
+    "slug": "soybean",
+    "name": "Soybean",
+    "local_names": ["Bhatta", "Soyabean", "Soya"],
+    "category": "Oilseed",
+    "commodity": "Soybean",
+    "default_variety": "Yellow",
+    "image": "/images/crops/soybean.jpg",
+    "description": "A kharif oilseed-pulse rich in protein and oil, mainly grown in central India on black soils and rainfall.",
+    "soil_types": ["black", "loamy", "clay_loam"],
+    "ph_min": 6.0, "ph_max": 7.5,
+    "temp_min_c": 20, "temp_max_c": 32,
+    "rainfall_min_mm": 450, "rainfall_max_mm": 700,
+    "water_requirement": "low",
+    "irrigation_critical": ["Flowering", "Pod filling"],
+    "duration_min_days": 90, "duration_max_days": 110,
+    "seasons": ["kharif"],
+    "sowing_window": "June–July, after 75–100 mm of steady rain",
+    "harvest_window": "October–November",
+    "input_cost_min": 11000, "input_cost_max": 17000,
+    "yield_min": 9, "yield_max": 13,
+    "yield_note": "Soybean in quintals per acre with timely sowing and good rainfall; late sowing or dry spells reduce yield.",
+    "risks": ["Yellow mosaic virus and stem fly in early season", "Dry spell at flowering and pod filling", "Pods shatter if harvest is delayed"],
+    "states": ["Madhya Pradesh", "Maharashtra", "Rajasthan", "Karnataka", "Gujarat", "Telangana", "Chhattisgarh", "Uttar Pradesh"],
+    "npk_note": "Typical guidance (per acre): N 10–12 kg, P2O5 24–28 kg, K2O 12–16 kg, plus Rhizobium + PSB seed treatment and sulphur where deficient.",
+    "seed_rate": "28–32 kg per acre for bold-seeded varieties; 32–36 kg for small-seeded types.",
+    "spacing": "45 cm between rows and 5 cm between plants (about 1.2–1.5 lakh plants per acre).",
+    "varieties": ["JS 95-60 / JS 20-34 (Madhya Pradesh, Maharashtra)", "JS 20-29 / JS 21-72 (central India)", "RVS 2001-4 / NRC 86 (Maharashtra, Karnataka)", "KDS 726 / PS 1225 (Rajasthan, Gujarat)", "Local notified varieties for your zone"],
+    "stages": [
+      {"name": "Land preparation & seed treatment", "start_day": -8, "end_day": -1, "tasks": [
+        {"title": "Harrow to conserve moisture and level the field", "category": "land_preparation", "offset_days": -5, "description": "Deep ploughing is not needed every year; shallow tillage conserves moisture."},
+        {"title": "Treat seed with Rhizobium + PSB and bio-fungicide", "category": "sowing", "offset_days": -1, "description": "Seed treatment improves nodulation and protects against seed-borne disease."}
+      ]},
+      {"name": "Sowing & germination", "start_day": 0, "end_day": 10, "tasks": [
+        {"title": "Sow at 3–4 cm depth in rows after 75–100 mm of rain", "category": "sowing", "offset_days": 0, "description": "Sow by late June to early July. Deep sowing reduces germination."},
+        {"title": "Check plant stand and fill gaps", "category": "general", "offset_days": 7, "description": "Target 45 × 5 cm spacing with a healthy plant stand."}
+      ]},
+      {"name": "Vegetative growth", "start_day": 11, "end_day": 35, "tasks": [
+        {"title": "First weeding at 20–25 days", "category": "weed", "offset_days": 22, "description": "Keep weeds away during the first month; soybean grows slowly at first."},
+        {"title": "Scout for stem fly, girdle beetle and leaf-eating caterpillars", "category": "pest", "offset_days": 30, "description": "Check stems for tunnelling and leaves for feeding damage."}
+      ]},
+      {"name": "Flowering & pod formation", "start_day": 36, "end_day": 65, "tasks": [
+        {"title": "Scout for yellow mosaic virus and whitefly", "category": "disease", "offset_days": 42, "description": "Remove infected plants showing bright yellow patches; whitefly spreads the virus."},
+        {"title": "Protect the crop from moisture stress at flowering if irrigation is available", "category": "irrigation", "offset_days": 48, "description": "One protective irrigation at flowering or pod filling can save yield in a dry spell."},
+        {"title": "Monitor for pod borer and leaf folder", "category": "pest", "offset_days": 56, "description": "Inspect flowers and pods weekly; record pest observations in Crop Health."}
+      ]},
+      {"name": "Pod filling & maturity", "start_day": 66, "end_day": 90, "tasks": [
+        {"title": "Check pods for maturity and stop field operations", "category": "harvest", "offset_days": 82, "description": "Leaves begin to yellow and shed as pods fill — avoid walking through the field."}
+      ]},
+      {"name": "Harvest & sale", "start_day": 91, "end_day": 112, "tasks": [
+        {"title": "Harvest when 90% leaves shed and pods turn brown", "category": "harvest", "offset_days": 92, "description": "Harvest early morning to reduce pod shattering. Adjust to your variety's maturity."},
+        {"title": "Dry seed to 12% moisture and thresh gently", "category": "post_harvest", "offset_days": 97, "description": "Avoid high thresher speed, which splits seed and reduces oil quality."},
+        {"title": "Check mandi prices and plan sale", "category": "market", "offset_days": 102, "description": "Oil mills and mandis are the main buyers; check moisture and foreign matter norms."}
+      ]}
+    ],
+    "guide": {
+      "introduction": "Soybean is a kharif oilseed-pulse rich in protein and oil, mainly grown in Madhya Pradesh, Maharashtra, Rajasthan and Karnataka. It grows well on black soils with monsoon rainfall and adds nitrogen to the soil.",
+      "suitable_varieties": "JS 95-60, JS 20-34, JS 20-29, JS 21-72, RVS 2001-4, KDS 726 and PS 1225 are widely grown. Choose a variety notified for your state and sow by early July for best results.",
+      "soil_preparation": "Soybean suits black, loamy and clay loam soils with pH 6.0–7.5. It tolerates slightly heavy soils but not waterlogging. Retain crop residue on the surface where possible to conserve moisture.",
+      "land_preparation": "One or two harrowings are enough to prepare a firm seedbed. Avoid deep ploughing in black soils. Ensure drainage channels so that heavy rain does not stand in the field.",
+      "seed_selection": "Use certified seed with high germination from the previous season. Soybean seed loses viability quickly if stored in humid conditions — test germination before sowing.",
+      "seed_treatment": "Treat seed with Rhizobium, PSB and a bio-fungicide as per label. This improves nodulation and early vigour, especially in fields where soybean is grown every year.",
+      "sowing_method": "Sow at 3–4 cm depth in rows 45 cm apart, 5 cm between plants, after 75–100 mm of steady rain. Sowing too deep or too early in dry soil leads to poor emergence.",
+      "spacing": "45 cm between rows and about 5 cm between plants. A thin stand can be gap-filled within a week; do not sow late just to fill gaps.",
+      "irrigation_schedule": "Soybean is mainly rainfed. One protective irrigation at flowering or pod filling can improve yield if a dry spell occurs. Avoid irrigation during heavy rain or in waterlogged fields.",
+      "nutrient_management": "Typical dose per acre: N 10–12 kg, P2O5 24–28 kg and K2O 12–16 kg, plus sulphur where the soil test indicates deficiency. Biofertiliser seed treatment reduces the need for nitrogen.",
+      "fertilizer_guidance": "Place the full basal dose at sowing with a seed drill, below and away from the seed. A small nitrogen top-dress is usually not needed if nodules are healthy.",
+      "weed_management": "Weed at 20–25 days after sowing; the critical weed period is the first 30–35 days. Hand-weeding or a recommended herbicide per label works. Avoid hoeing deep near the roots after flowering.",
+      "pest_management": "Stem fly, girdle beetle, semiloopers, leaf folders and pod borers are the main pests. Monitor weekly, use pheromone traps for pod borer, and conserve natural enemies. Use recommended products only when pest levels cross local thresholds and follow label directions.",
+      "disease_prevention": "Yellow mosaic virus, charcoal rot, Rhizoctonia aerial blight and bacterial pustule occur in different regions. Use resistant varieties, clean seed, crop rotation with cereals, and avoid excess moisture. Remove virus-infected plants early.",
+      "growth_stages": "Germination (0–8 days) → vegetative growth (10–35 days) → flowering (35–50 days) → pod formation (50–70 days) → pod filling and maturity (70–95 days) → harvest (90–110 days).",
+      "harvesting_methods": "Harvest when 90% of leaves have shed and pods turn brown. Harvest in the early morning to reduce shattering. Adjust harvest date to your variety's maturity and avoid over-drying in the field.",
+      "post_harvest_handling": "Dry the harvested crop in the sun, then thresh gently at correct moisture. Higher thresher speeds split the seed and reduce germination and oil quality. Clean and dry to about 12% moisture.",
+      "storage": "Store in dry, ventilated bags on pallets. Soybean seed is oil-rich and heats quickly if damp; never bag warm seed. For seed purpose, store in cool, dry conditions and check germination before the next season.",
+      "selling_guidance": "Oil mills, traders and mandis buy soybean. Price depends on moisture, foreign matter and oil content. Compare nearby mandis, check daily arrivals and the current price trend before deciding when to sell."
+    }
+  },
+  {
+    "slug": "mustard",
+    "name": "Mustard (Rapeseed-Mustard)",
+    "local_names": ["Sarson", "Rai", "Aavalu", "Mohari"],
+    "category": "Oilseed",
+    "commodity": "Mustard",
+    "default_variety": "Seed",
+    "image": "/images/crops/mustard.jpg",
+    "description": "A hardy winter oilseed that grows on residual moisture with little water. Yellow sarson, brown sarson and rai types suit different regions.",
+    "soil_types": ["loamy", "sandy_loam", "clay_loam"],
+    "ph_min": 6.0, "ph_max": 7.5,
+    "temp_min_c": 10, "temp_max_c": 25,
+    "rainfall_min_mm": 250, "rainfall_max_mm": 450,
+    "water_requirement": "low",
+    "irrigation_critical": ["Pre-flowering", "Siliqua formation"],
+    "duration_min_days": 110, "duration_max_days": 140,
+    "seasons": ["rabi"],
+    "sowing_window": "October (timely); early November (late-sown varieties)",
+    "harvest_window": "February–March",
+    "input_cost_min": 9000, "input_cost_max": 14000,
+    "yield_min": 6, "yield_max": 9,
+    "yield_note": "Mustard seed in quintals per acre under timely sowing; late sowing and aphid attack reduce yield.",
+    "risks": ["Mustard aphid colonies in cool, cloudy weather", "White rust and Alternaria blight", "Lodging and seed shattering if harvest is delayed"],
+    "states": ["Rajasthan", "Madhya Pradesh", "Haryana", "Uttar Pradesh", "Gujarat", "West Bengal", "Jharkhand", "Punjab", "Assam", "Chhattisgarh"],
+    "npk_note": "Typical guidance (per acre): N 24–32 kg, P2O5 16–20 kg, K2O 8–12 kg, plus sulphur 8–12 kg (most mustard soils respond to sulphur). Apply all P, K, sulphur and half N at sowing; top-dress the rest N with the first irrigation.",
+    "seed_rate": "1.5–2 kg per acre for small-seeded varieties; 2.5–3 kg for bold-seeded types.",
+    "spacing": "30–45 cm between rows and 10–15 cm between plants; sowing depth 2–3 cm.",
+    "varieties": ["Pusa Bold / Pusa Mustard 21 (north India)", "RH-749 / RH-725 (Haryana, Rajasthan, Punjab)", "Giriraj (Rajasthan, late-sown)", "NRCHB-101 / DRMRIJ-31 (central India)", "Local yellow sarson or toria types for specific regions"],
+    "stages": [
+      {"name": "Land preparation & seed", "start_day": -10, "end_day": -1, "tasks": [
+        {"title": "Plough lightly and level to conserve moisture", "category": "land_preparation", "offset_days": -6, "description": "Mustard grows on residual moisture — avoid deep ploughing that dries the soil."},
+        {"title": "Use certified seed and treat against aphid and blight as per label", "category": "sowing", "offset_days": -2, "description": "Choose a variety suited to timely or late sowing."}
+      ]},
+      {"name": "Sowing & early growth", "start_day": 0, "end_day": 20, "tasks": [
+        {"title": "Sow shallow (2–3 cm) in rows 30–45 cm apart", "category": "sowing", "offset_days": 0, "description": "Sow by mid-October for best yields; use a slightly higher seed rate for late sowing."},
+        {"title": "Thin crowded plants and remove weeds at 15–20 days", "category": "weed", "offset_days": 16, "description": "Thin to 10–15 cm between plants — overcrowding invites aphids and lodging."}
+      ]},
+      {"name": "Vegetative growth & branching", "start_day": 21, "end_day": 45, "tasks": [
+        {"title": "Top-dress nitrogen and irrigate if soil is dry", "category": "nutrient", "offset_days": 28, "description": "Apply the remaining nitrogen in moist soil; one irrigation at this stage helps branching."},
+        {"title": "Scout for aphids, sawfly and painted bug", "category": "pest", "offset_days": 36, "description": "Check the underside of leaves and growing tips for aphid colonies."}
+      ]},
+      {"name": "Flowering & siliqua formation", "start_day": 46, "end_day": 85, "tasks": [
+        {"title": "Irrigate at flowering and siliqua formation if water is available", "category": "irrigation", "offset_days": 55, "description": "This is the most critical irrigation; flowering and pod filling decide yield."},
+        {"title": "Monitor aphid colonies and white rust", "category": "pest", "offset_days": 62, "description": "Aphids multiply fast in cloudy, cool weather. Look for white pustules on leaves and stems."},
+        {"title": "Watch for lodging and remove alternate weed hosts", "category": "disease", "offset_days": 72, "description": "Remove cruciferous weeds that carry white rust and Alternaria."}
+      ]},
+      {"name": "Maturity, harvest & sale", "start_day": 86, "end_day": 135, "tasks": [
+        {"title": "Harvest when 75–80% siliquae turn yellow-brown", "category": "harvest", "offset_days": 102, "description": "Harvest in the morning to limit shattering. Adjust to your variety's duration."},
+        {"title": "Dry and thresh carefully to avoid seed shattering", "category": "post_harvest", "offset_days": 108, "description": "Sun-dry on tarpaulin, thresh gently and clean the seed."},
+        {"title": "Check mustard prices and sell when ready", "category": "market", "offset_days": 114, "description": "Compare modal prices and oil content norms at nearby mandis before selling."}
+      ]}
+    ],
+    "guide": {
+      "introduction": "Mustard is a hardy rabi oilseed that grows mostly on residual soil moisture with one or two irrigations. It gives quick income in winter and fits well after paddy or maize.",
+      "suitable_varieties": "For north India, Pusa Bold, Pusa Mustard 21, RH-749 and RH-725 are common; Giriraj suits late sowing in Rajasthan. Central India uses NRCHB-101 and DRMRIJ-31. Match the variety to your sowing date.",
+      "soil_preparation": "Mustard grows well on loamy, sandy loam and clay loam soils with pH 6.0–7.5. It tolerates light salinity. A well-drained field is essential.",
+      "land_preparation": "Plough lightly and harrow to conserve residual moisture after the previous crop. Avoid deep ploughing, which dries the seed zone. Level the field for even irrigation.",
+      "seed_selection": "Use certified seed of a recommended variety. Mustard seed is small — handle carefully and use the correct seed rate. For late sowing, select a short-duration variety.",
+      "seed_treatment": "Treat seed with a recommended fungicide or bio-agent against white rust, Alternaria and damping off, following the product label. Where aphid is a recurring problem, ask your KVK about resistant varieties.",
+      "sowing_method": "Sow in rows 30–45 cm apart at 2–3 cm depth with a seed drill or behind the plough. Sow by mid-October in most areas; late sowing after early November reduces yield.",
+      "spacing": "30–45 cm between rows and 10–15 cm between plants. Thin the stand at 15–20 days to prevent overcrowding, which increases pest and disease pressure.",
+      "irrigation_schedule": "Mustard usually needs one or two irrigations: the first before flowering (20–35 days after sowing) and the second at siliqua formation. Avoid irrigation during heavy fog or when aphids are severe.",
+      "nutrient_management": "Typical per-acre dose: N 24–32 kg, P2O5 16–20 kg, K2O 8–12 kg and sulphur 8–12 kg. Mustard responds strongly to sulphur. Apply all phosphorus, potassium, sulphur and half the nitrogen at sowing.",
+      "fertilizer_guidance": "Place phosphorus, potassium, sulphur and half the nitrogen at sowing. Top-dress the remaining nitrogen with the first irrigation. Applying sulphur in the form of gypsum or single super phosphate also improves oil content.",
+      "weed_management": "Thin and weed at 15–20 days. Remove cruciferous weeds that carry white rust and Alternaria. A second weeding at 30–35 days helps where weeds are heavy.",
+      "pest_management": "Mustard aphid is the most damaging pest — it multiplies in cool, cloudy weather. Inspect growing tips and undersides of leaves twice a week, remove heavily infested shoots, and conserve ladybird beetles and syrphid flies. Use recommended products only when aphid colonies cross local thresholds and follow label directions strictly.",
+      "disease_prevention": "White rust, Alternaria blight, downy mildew and sclerotinia rot are common. Use clean treated seed, avoid dense stands and excess nitrogen, remove infected debris, and follow crop rotation with cereals or pulses.",
+      "growth_stages": "Germination (0–8 days) → rosette and branching (20–45 days) → flowering (50–70 days) → siliqua (pod) formation (70–95 days) → maturity (110–130 days) → harvest (110–140 days).",
+      "harvesting_methods": "Harvest when 75–80% of siliquae turn yellow-brown. Harvest in the morning to reduce shattering, stack for a few days, then thresh on a clean floor or tarpaulin.",
+      "post_harvest_handling": "Dry the seed to 8–9% moisture, clean and grade it. Store in clean bags. Moisture above 10% causes heating and rancidity of oil.",
+      "storage": "Store in dry, ventilated bags on pallets or in hermetic bags. Keep away from strong-smelling materials as mustard seed absorbs odours. Check regularly for insects and rodents.",
+      "selling_guidance": "Mustard prices depend on variety, moisture and oil content. Compare mandi modal prices and oil mill quotes. If you have safe storage, you can watch the price trend and arrivals before deciding the sale date."
+    }
+  },
+  {
+    "slug": "cotton",
+    "name": "Cotton",
+    "local_names": ["Kapas", "Rui", "Parchu", "Karpas"],
+    "category": "Cash Crop",
+    "commodity": "Cotton",
+    "default_variety": "Medium Staple",
+    "image": "/images/crops/cotton.jpg",
+    "description": "The main fibre crop of India, grown over a long kharif season on black and loamy soils. Cotton needs careful pest scouting and clean picking.",
+    "soil_types": ["black", "clay_loam", "loamy"],
+    "ph_min": 6.0, "ph_max": 8.0,
+    "temp_min_c": 21, "temp_max_c": 35,
+    "rainfall_min_mm": 500, "rainfall_max_mm": 900,
+    "water_requirement": "medium",
+    "irrigation_critical": ["Flowering", "Boll formation", "Boll development"],
+    "duration_min_days": 150, "duration_max_days": 190,
+    "seasons": ["kharif"],
+    "sowing_window": "May–June (irrigated); June–July (rainfed)",
+    "harvest_window": "October–January (multiple pickings)",
+    "input_cost_min": 22000, "input_cost_max": 35000,
+    "yield_min": 8, "yield_max": 12,
+    "yield_note": "Seed cotton (kapas) in quintals per acre; ginning gives about one-third lint. Yield varies widely with pest control and picking quality.",
+    "risks": ["Pink bollworm and sucking pests (whitefly, jassids, thrips) right through the season", "Waterlogging and root rot in heavy soils", "Contamination from dirty picking and storage lowers price"],
+    "states": ["Gujarat", "Maharashtra", "Telangana", "Andhra Pradesh", "Karnataka", "Madhya Pradesh", "Punjab", "Haryana", "Rajasthan", "Tamil Nadu"],
+    "npk_note": "Typical guidance (per acre): N 48–60 kg, P2O5 24–30 kg, K2O 24–30 kg, plus farmyard manure. Apply full P and K and one-third N at sowing; split the rest N at squaring and flowering. Avoid excess nitrogen, which invites sucking pests.",
+    "seed_rate": "700–750 g of Bt hybrid seed per acre (about one packet of 450 g covers 0.6–0.7 acre). Use certified, non-spurious seed only.",
+    "spacing": "90 × 60 cm or 120 × 45 cm on ridges; about 7,000–9,000 plants per acre.",
+    "varieties": ["Approved Bt cotton hybrids for your state (e.g., Bollgard-II types sold by licensed dealers)", "Non-Bt desi and hirsutum varieties certified for your zone", "Choose hybrids with resistance to sucking pests where available and approved", "Ask your KVK for the current recommended hybrid list"],
+    "stages": [
+      {"name": "Land preparation & seed", "start_day": -12, "end_day": -1, "tasks": [
+        {"title": "Deep ploughing and ridge/bed formation", "category": "land_preparation", "offset_days": -8, "description": "Cotton roots go deep. Ridges improve drainage and early root growth."},
+        {"title": "Buy certified seed and treat it as per label", "category": "sowing", "offset_days": -2, "description": "Buy only sealed, licensed seed packets and keep the bill."}
+      ]},
+      {"name": "Sowing & germination", "start_day": 0, "end_day": 15, "tasks": [
+        {"title": "Sow on ridges at 90 × 60 cm or 120 × 45 cm", "category": "sowing", "offset_days": 0, "description": "Sow 3–4 cm deep in moist soil after sufficient rain or pre-sowing irrigation."},
+        {"title": "Thin to one plant per hill and fill gaps", "category": "general", "offset_days": 12, "description": "Gap filling within 10 days keeps the stand uniform."}
+      ]},
+      {"name": "Vegetative growth & squaring", "start_day": 16, "end_day": 60, "tasks": [
+        {"title": "First weeding, hoeing and nitrogen top-dress", "category": "weed", "offset_days": 26, "description": "Keep the field weed-free in the first 60 days. Apply one-third nitrogen at squaring."},
+        {"title": "Scout for sucking pests — whitefly, jassids, thrips, aphids", "category": "pest", "offset_days": 40, "description": "Inspect 20 plants in 5 spots weekly. Record pest counts in Crop Health."},
+        {"title": "Set up pheromone traps for pink bollworm", "category": "pest", "offset_days": 52, "description": "Install 4–5 traps per acre at flowering and check moth catches weekly."}
+      ]},
+      {"name": "Flowering & boll formation", "start_day": 61, "end_day": 105, "tasks": [
+        {"title": "Apply remaining nitrogen and potassium before flowering", "category": "nutrient", "offset_days": 64, "description": "Potassium supports boll retention. Apply in moist soil."},
+        {"title": "Irrigate at flowering and boll development", "category": "irrigation", "offset_days": 72, "description": "Avoid water stress at flowering; do not flood the field."},
+        {"title": "Scout for pink bollworm and bollworm damage in green bolls", "category": "pest", "offset_days": 82, "description": "Cut and open 20 green bolls to check for pink larvae and rosette flowers."}
+      ]},
+      {"name": "Boll development & picking", "start_day": 106, "end_day": 150, "tasks": [
+        {"title": "Irrigate at boll filling; avoid waterlogging", "category": "irrigation", "offset_days": 115, "description": "Light, frequent irrigation is better than heavy flooding."},
+        {"title": "Start clean picking when bolls open fully", "category": "harvest", "offset_days": 130, "description": "Pick dry cotton in the morning after dew dries. Use clean cloth bags, not plastic."},
+        {"title": "Continue picking at 8–10 day intervals", "category": "harvest", "offset_days": 142, "description": "Keep first, second and later pickings separate — early pickings are cleaner and get a better price."}
+      ]},
+      {"name": "Post-harvest & marketing", "start_day": 151, "end_day": 190, "tasks": [
+        {"title": "Dry kapas to safe moisture on clean tarpaulin", "category": "post_harvest", "offset_days": 152, "description": "Never dry cotton on soil or roads; remove leaves, bracts and dirty locks before sale."},
+        {"title": "Check mandi prices and sell by quality grade", "category": "market", "offset_days": 158, "description": "Staple length, micronaire and trash decide the price — compare ginners and mandis."}
+      ]}
+    ],
+    "guide": {
+      "introduction": "Cotton is India's main fibre crop, grown over a long kharif season of 150–190 days. It needs deep soils, careful nutrient management and, above all, weekly pest scouting and clean picking.",
+      "suitable_varieties": "Use only certified hybrids or varieties approved for your state, bought from a licensed dealer with a proper bill. Bt hybrids are widely grown for bollworm control; non-Bt desi and hirsutum varieties suit low-input areas. Ask your KVK for the current recommended list before buying.",
+      "soil_preparation": "Cotton does best on black, clay loam and loamy soils with pH 6.0–8.0. Deep, well-drained soils with good water-holding capacity give the best yields. Avoid shallow, rocky or waterlogged fields.",
+      "land_preparation": "Do deep ploughing once in 2–3 years, then harrow and form ridges or broad beds. Ridges improve drainage and early root growth. Incorporate farmyard manure before the last harrowing.",
+      "seed_selection": "Buy sealed, certified seed packets with a valid bill and check the packet for the company, hybrid name, germination percentage and lot number. Never buy loose or unlabelled Bt seed.",
+      "seed_treatment": "Treat seed with a recommended fungicide and, if advised, an insecticide per label to protect against sucking pests and damping off in the first 2–3 weeks. Follow the label strictly.",
+      "sowing_method": "Sow on ridges at 3–4 cm depth when soil moisture is adequate, usually May–June for irrigated and June–July for rainfed crops. Keep 90 × 60 cm or 120 × 45 cm spacing. Irrigate lightly if soil is dry.",
+      "spacing": "90 × 60 cm or 120 × 45 cm, giving about 7,000–9,000 plants per acre. Wider spacing in fertile soils reduces humidity and pest build-up.",
+      "irrigation_schedule": "Cotton needs irrigation at flowering, boll formation and boll development. In rainfed areas, conserve moisture with ridges and intercultivation. Avoid waterlogging at all stages — it causes root rot and leaf reddening.",
+      "nutrient_management": "Typical per-acre dose: N 48–60 kg, P2O5 24–30 kg and K2O 24–30 kg, adjusted to soil test. Excess nitrogen makes the crop lush and attracts sucking pests. Split nitrogen into three doses.",
+      "fertilizer_guidance": "Apply full phosphorus and potassium and one-third nitrogen at sowing. Top-dress one-third nitrogen at squaring (30–35 days) and the remaining one-third at flowering. Apply potassium before flowering for better boll retention.",
+      "weed_management": "Keep the field weed-free for the first 60 days. Intercultivate and hoe at 20–25 and 40–45 days. Hand-remove weeds around plants and avoid hoeing too close to roots after flowering.",
+      "pest_management": "Sucking pests (whitefly, jassids, thrips, aphids) and pink bollworm are the biggest threats. Scout 20 plants in 5 spots every week, use yellow sticky traps and 4–5 pheromone traps per acre, and record pest counts. Use need-based recommended products only, rotating modes of action and following label doses and waiting periods. Never mix pesticides without expert advice.",
+      "disease_prevention": "Root rot, damping off, bacterial blight, Alternaria leaf spot and grey mildew occur in different regions. Use treated seed, well-drained fields, balanced nutrition and crop rotation. Remove and destroy diseased plants and crop residue after harvest.",
+      "growth_stages": "Germination (0–10 days) → vegetative growth and squaring (25–60 days) → flowering (60–80 days) → boll formation (80–110 days) → boll development and opening (110–150 days) → picking (140–190 days).",
+      "harvesting_methods": "Pick fully opened bolls in dry weather, usually every 8–10 days, for 3–5 pickings. Pick in the morning after dew dries, use clean cloth bags, and keep early pickings separate for a better price. Do not pull unopened bolls.",
+      "post_harvest_handling": "Dry kapas on clean tarpaulin to safe moisture (about 8–10%). Remove leaves, bracts and dirty locks. Clean, uncontaminated cotton gets a higher price from ginners and mandis.",
+      "storage": "Store kapas in a dry, ventilated place on tarpaulin or wooden pallets, away from moisture, oil and fire. Keep pickings separate. Do not store seed cotton in damp rooms or with fertilisers and pesticides.",
+      "selling_guidance": "Cotton price depends on staple length, micronaire, strength and trash content. Compare quotes from licensed ginners and mandi modal prices. Sell graded, clean lots and keep records of weight and quality for each lot."
+    }
+  },
+  {
+    "slug": "tomato",
+    "name": "Tomato",
+    "local_names": ["Tamatar", "Thakkali", "Tomatl"],
+    "category": "Vegetable",
+    "commodity": "Tomato",
+    "default_variety": "Hybrid",
+    "image": "/images/crops/tomato.jpg",
+    "description": "A high-value, short-duration vegetable with steady demand but volatile prices. Success comes from healthy seedlings, staking and staggered picking.",
+    "soil_types": ["sandy_loam", "loamy", "red", "clay_loam"],
+    "ph_min": 6.0, "ph_max": 7.5,
+    "temp_min_c": 18, "temp_max_c": 32,
+    "rainfall_min_mm": 400, "rainfall_max_mm": 700,
+    "water_requirement": "high",
+    "irrigation_critical": ["Transplanting", "Flowering", "Fruit set", "Fruit development"],
+    "duration_min_days": 90, "duration_max_days": 120,
+    "seasons": ["kharif", "rabi", "zaid"],
+    "sowing_window": "Nursery: May–June (kharif), Sep–Oct (rabi), Dec–Jan (zaid)",
+    "harvest_window": "90–120 days after nursery sowing; pickings continue for 4–8 weeks",
+    "input_cost_min": 25000, "input_cost_max": 45000,
+    "yield_min": 80, "yield_max": 140,
+    "yield_note": "Fresh tomato in quintals per acre with good hybrids and management. Prices are highly volatile — plan for both high and low price weeks.",
+    "risks": ["Fruit borer, whitefly and leaf curl virus complex", "Late blight and early blight in humid or foggy weather", "Price crashes during peak harvest weeks; perishable within days"],
+    "states": ["Andhra Pradesh", "Karnataka", "Maharashtra", "Madhya Pradesh", "Gujarat", "Tamil Nadu", "Telangana", "Uttar Pradesh", "West Bengal", "Odisha", "Himachal Pradesh", "Bihar"],
+    "npk_note": "Typical guidance (per acre): N 48–60 kg, P2O5 24–32 kg, K2O 32–40 kg, plus farmyard manure. Apply full P and K and half N as basal; split the remaining N in two top-dresses. Calcium and boron help against fruit cracking and blossom-end rot.",
+    "seed_rate": "80–100 g hybrid seed per acre for raising nursery (about 8,000–10,000 seedlings).",
+    "spacing": "60 cm between rows (paired rows on raised beds) and 45 cm between plants; about 7,000–8,000 plants per acre.",
+    "varieties": ["Arka Rakshak / Arka Samrat (dual disease tolerant, IIHR)", "Abhinav / Sahoo / US-440 (widely grown hybrids)", "Arka Abha / Arka Alok (bacterial wilt tolerant)", "Roma / Rio Grande (processing types)", "State-recommended hybrids tolerant to leaf curl virus"],
+    "stages": [
+      {"name": "Nursery & land preparation", "start_day": -25, "end_day": -1, "tasks": [
+        {"title": "Raise nursery in trays or raised beds with treated seed", "category": "sowing", "offset_days": -25, "description": "Use a clean coco-peat or soil mix and a raised bed. Cover with a shade net or plastic tunnel for the first 10 days."},
+        {"title": "Prepare raised beds with FYM and basal fertiliser", "category": "land_preparation", "offset_days": -6, "description": "Tomato dislikes waterlogging — raised beds and good drainage are essential."}
+      ]},
+      {"name": "Transplanting & establishment", "start_day": 0, "end_day": 14, "tasks": [
+        {"title": "Transplant 25–30 day old seedlings at 60 × 45 cm", "category": "sowing", "offset_days": 0, "description": "Transplant in the evening, water immediately and plant the seedling slightly deeper than in the nursery."},
+        {"title": "Fill gaps and give light irrigation", "category": "general", "offset_days": 5, "description": "Replace dead seedlings within a week to keep the crop uniform."}
+      ]},
+      {"name": "Vegetative growth", "start_day": 15, "end_day": 35, "tasks": [
+        {"title": "Weed, earth up and stake plants", "category": "weed", "offset_days": 22, "description": "Staking keeps fruit off the ground and reduces fruit rot and borer damage."},
+        {"title": "Top-dress nitrogen and scout for whitefly, thrips and leaf miner", "category": "nutrient", "offset_days": 28, "description": "Apply the first nitrogen top-dress, then inspect the underside of leaves for sucking pests."}
+      ]},
+      {"name": "Flowering & fruit set", "start_day": 36, "end_day": 65, "tasks": [
+        {"title": "Irrigate uniformly and avoid excess nitrogen", "category": "irrigation", "offset_days": 44, "description": "Erratic watering causes fruit cracking and blossom-end rot. Drip with mulch is ideal."},
+        {"title": "Scout for fruit borer and early blight", "category": "pest", "offset_days": 50, "description": "Look for holes in fruits and dark concentric rings on lower leaves."},
+        {"title": "Support plants and remove diseased leaves", "category": "disease", "offset_days": 58, "description": "Remove yellow or spotted lower leaves early in the morning and carry them out of the field."}
+      ]},
+      {"name": "Fruit development & picking", "start_day": 66, "end_day": 95, "tasks": [
+        {"title": "Harvest fruits at breaker/pink stage every 2–3 days", "category": "harvest", "offset_days": 72, "description": "Pick with the calyx intact. Use crates, not gunny bags, to avoid bruising."},
+        {"title": "Watch for late blight in cool, humid weather", "category": "disease", "offset_days": 78, "description": "Late blight spreads fast in fog or cool rain. Report sudden water-soaked lesions to your KVK immediately."},
+        {"title": "Continue picking and grade fruit for market", "category": "harvest", "offset_days": 88, "description": "Grade into uniform sizes and pack in ventilated crates for a better price."}
+      ]},
+      {"name": "Late harvest & marketing", "start_day": 96, "end_day": 120, "tasks": [
+        {"title": "Pick remaining fruits and sort by grade", "category": "harvest", "offset_days": 100, "description": "Remove damaged and over-ripe fruits before packing."},
+        {"title": "Compare mandi prices; sell fresh and grade-wise", "category": "market", "offset_days": 104, "description": "Tomato prices change daily. Check the price trend and nearby markets before sending produce."}
+      ]}
+    ],
+    "guide": {
+      "introduction": "Tomato is a high-value vegetable with steady household demand, but its prices are among the most volatile of all crops. It matures in 90–120 days from nursery sowing, with pickings continuing for several weeks.",
+      "suitable_varieties": "Choose hybrids or varieties with tolerance to the diseases common in your area — for example Arka Rakshak and Arka Samrat (bacterial wilt and leaf curl tolerance), Abhinav, Sahoo, US-440, Arka Abha and Arka Alok. In leaf curl virus-prone areas, select a tolerant hybrid and manage whitefly from the nursery stage.",
+      "soil_preparation": "Tomato grows best on sandy loam, loamy, red loam and clay loam soils with pH 6.0–7.5. It is sensitive to waterlogging and salinity. Add well-rotted farmyard manure and form raised beds.",
+      "land_preparation": "Plough and harrow to a fine tilth, then form raised beds or ridges about 1–1.2 m wide. Good drainage is essential, especially in kharif. Install drip lines and mulch if available — they save water and reduce fruit rot.",
+      "seed_selection": "Buy hybrid or variety seed from a licensed dealer and check the packing date and germination percentage. For 1 acre you need only 80–100 g of seed, so buy fresh seed each season.",
+      "seed_treatment": "Treat seed with a recommended bio-fungicide or fungicide (for example Trichoderma-based products) as per label before sowing. Raising seedlings in clean pro-trays with coco-peat reduces soil-borne disease.",
+      "sowing_method": "Sow in nursery trays or raised beds and transplant 25–30 day old, sturdy seedlings in the evening. Plant on raised beds at 60 × 45 cm. Avoid transplanting weak or leggy seedlings.",
+      "spacing": "60 cm between rows and 45 cm between plants, often on paired rows on raised beds. Staking with bamboo or twine keeps plants upright and fruit clean.",
+      "irrigation_schedule": "Tomato needs frequent, uniform irrigation. Drip irrigation with mulch is ideal. Keep soil moist but not saturated at transplanting, flowering, fruit set and fruit development. Irregular watering leads to fruit cracking and blossom-end rot. Stop irrigation before heavy rain to reduce blight.",
+      "nutrient_management": "Apply farmyard manure plus a soil-test-based NPK dose — typical per acre: N 48–60 kg, P2O5 24–32 kg and K2O 32–40 kg. Tomato responds to potassium and calcium. Avoid excess nitrogen, which produces leafy plants with few fruits and more pests.",
+      "fertilizer_guidance": "Apply full phosphorus and potassium and half the nitrogen as basal before transplanting. Top-dress the remaining nitrogen in two splits at 20–25 days and 40–45 days after transplanting. Use water-soluble fertilisers through drip only as per recommendation.",
+      "weed_management": "Keep the beds weed-free, especially in the first 4–5 weeks. Hand-weeding at 20–25 days and 40–45 days, plus mulching, keeps the bed clean. Avoid deep digging near the root zone.",
+      "pest_management": "Fruit borer, whitefly, thrips, leaf miner and mites are the main pests. Use pheromone traps for fruit borer, yellow sticky traps for whitefly, and remove infected plants showing leaf curl. Spray neem-based products or recommended insecticides only when pest levels cross local thresholds, following label doses and waiting periods. Never use unapproved or raw pesticides on vegetables.",
+      "disease_prevention": "Early blight, late blight, bacterial wilt, leaf curl virus and damping off are common. Use tolerant varieties and treated seed, raise seedlings in clean trays, rotate with cereals, avoid overhead irrigation in humid weather, and remove diseased plants immediately. For late blight, contact your KVK at once — it can destroy the crop within days.",
+      "growth_stages": "Nursery (25–30 days) → transplanting and establishment (0–14 days after transplanting) → vegetative growth (15–35 days) → flowering and fruit set (35–55 days) → fruit development and picking (60–95 days) → continued picking up to 120 days.",
+      "harvesting_methods": "Pick fruits at the breaker to pink stage for distant markets and at the red-ripe stage for local sale, every 2–3 days. Harvest with the calyx intact, early in the morning, and place fruits in plastic crates rather than gunny bags.",
+      "post_harvest_handling": "Grade fruits by size and colour and remove damaged or over-ripe fruit. Keep produce in shade and transport in ventilated crates. Tomato is perishable — plan harvest and transport for the cool parts of the day.",
+      "storage": "Tomato cannot be stored long at room temperature. For a short hold of a few days, keep fruits in a cool, shaded, ventilated place, or use a zero-energy cool chamber. For distant markets, harvest at breaker stage and transport quickly.",
+      "selling_guidance": "Tomato prices can swing sharply within a week. Check daily modal prices in several nearby markets, consider transport cost and grading, and avoid sending everything to one market on a peak arrival day. A price alert for your target price can help you decide."
+    }
+  },
+  {
+    "slug": "onion",
+    "name": "Onion",
+    "local_names": ["Pyaz", "Kanda", "Vengayam", "Eerulli"],
+    "category": "Vegetable",
+    "commodity": "Onion",
+    "default_variety": "Red",
+    "image": "/images/crops/onion.jpg",
+    "description": "A staple bulb vegetable with strong demand and storage ability. Maharashtra, Madhya Pradesh and Karnataka dominate supply.",
+    "soil_types": ["sandy_loam", "loamy", "red", "clay_loam"],
+    "ph_min": 6.0, "ph_max": 7.5,
+    "temp_min_c": 15, "temp_max_c": 30,
+    "rainfall_min_mm": 400, "rainfall_max_mm": 700,
+    "water_requirement": "medium",
+    "irrigation_critical": ["Transplanting", "Bulb initiation", "Bulb development"],
+    "duration_min_days": 100, "duration_max_days": 150,
+    "seasons": ["kharif", "rabi"],
+    "sowing_window": "Nursery: May–June (kharif), Sep–Oct (rabi)",
+    "harvest_window": "Kharif: Oct–Nov; Rabi: Mar–Apr",
+    "input_cost_min": 22000, "input_cost_max": 38000,
+    "yield_min": 60, "yield_max": 110,
+    "yield_note": "Fresh onion bulbs in quintals per acre. Storage losses of 10–25% are common without good curing and storage.",
+    "risks": ["Thrips damage and purple blotch in warm, humid weather", "Bolting and splitting from late transplanting or sudden temperature changes", "Rot in storage if bulbs are not cured properly"],
+    "states": ["Maharashtra", "Madhya Pradesh", "Karnataka", "Gujarat", "Rajasthan", "Andhra Pradesh", "Telangana", "Bihar", "West Bengal", "Haryana", "Uttar Pradesh"],
+    "npk_note": "Typical guidance (per acre): N 40–48 kg, P2O5 24–32 kg, K2O 32–40 kg, plus FYM and sulphur 8–12 kg. Apply full P, K, sulphur and half N as basal; top-dress the rest N in two splits before bulb formation. Stop nitrogen once bulbs start forming.",
+    "seed_rate": "3–4 kg seed per acre for nursery (about 10–12 kg for kharif).",
+    "spacing": "15 cm between rows and 10 cm between plants; transplant 40–45 day old seedlings.",
+    "varieties": ["N-2-4-1 / Bhima Super (kharif, Maharashtra)", "Bhima Raj / Bhima Dark Red (rabi)", "Arka Kalyan / Arka Niketan (IIHR)", "Agrifound Dark Red / Agrifound Light Red", "Local varieties recommended for your state and season"],
+    "stages": [
+      {"name": "Nursery & land preparation", "start_day": -30, "end_day": -1, "tasks": [
+        {"title": "Raise nursery on raised beds with treated seed", "category": "sowing", "offset_days": -28, "description": "Use well-drained raised beds and light irrigation. Seedlings are ready in 40–45 days."},
+        {"title": "Prepare friable beds with FYM and basal dose", "category": "land_preparation", "offset_days": -5, "description": "Onion bulbs need loose, well-drained soil. Form raised beds about 1.2 m wide."}
+      ]},
+      {"name": "Transplanting & establishment", "start_day": 0, "end_day": 15, "tasks": [
+        {"title": "Transplant 40–45 day old seedlings at 15 × 10 cm", "category": "sowing", "offset_days": 0, "description": "Trim the tops slightly before transplanting and plant 2–3 cm deep in the evening."},
+        {"title": "Give light irrigation and fill gaps", "category": "irrigation", "offset_days": 4, "description": "Keep the top soil moist until seedlings establish; replace missing plants within a week."}
+      ]},
+      {"name": "Vegetative growth", "start_day": 16, "end_day": 45, "tasks": [
+        {"title": "Weed and keep soil moist; top-dress nitrogen", "category": "weed", "offset_days": 24, "description": "Onions are poor competitors against weeds. Hand-weed carefully and apply the first nitrogen top-dress."},
+        {"title": "Scout for thrips and yellowing", "category": "pest", "offset_days": 36, "description": "Thrips cause silvery streaks and curled leaf tips. Record pest counts in Crop Health."}
+      ]},
+      {"name": "Bulb formation", "start_day": 46, "end_day": 82, "tasks": [
+        {"title": "Irrigate regularly during bulb development", "category": "irrigation", "offset_days": 55, "description": "Bulb size depends on steady moisture now. Avoid water stress and waterlogging."},
+        {"title": "Monitor for purple blotch and thrips", "category": "disease", "offset_days": 62, "description": "Purple blotch appears as sunken purple-centred spots in humid weather."},
+        {"title": "Avoid nitrogen after bulb initiation", "category": "nutrient", "offset_days": 70, "description": "Late nitrogen causes thick necks and poor storage."}
+      ]},
+      {"name": "Maturity & harvest", "start_day": 83, "end_day": 108, "tasks": [
+        {"title": "Stop irrigation 10–15 days before harvest", "category": "irrigation", "offset_days": 92, "description": "Dry soil helps bulbs mature and improves storage life."},
+        {"title": "Harvest when 50–60% tops fall over", "category": "harvest", "offset_days": 100, "description": "Lift bulbs with tops and a little root, taking care not to bruise them."}
+      ]},
+      {"name": "Curing, storage & marketing", "start_day": 109, "end_day": 148, "tasks": [
+        {"title": "Cure bulbs in shade for 2–3 weeks before storage or sale", "category": "post_harvest", "offset_days": 110, "description": "Air-dry bulbs under shade until necks shrink. Remove thick-necked and damaged bulbs."},
+        {"title": "Monitor stored bulbs for rot and sprouting", "category": "post_harvest", "offset_days": 126, "description": "Check the store every two weeks and remove rotting bulbs immediately."},
+        {"title": "Compare mandi prices and sell", "category": "market", "offset_days": 130, "description": "Onion prices vary sharply by month and grade. Compare Lasalgaon and nearby mandis."}
+      ]}
+    ],
+    "guide": {
+      "introduction": "Onion is a staple bulb vegetable with strong demand across India. It stores reasonably well after curing, which means farmers with good storage can spread their sales instead of selling everything at harvest.",
+      "suitable_varieties": "Kharif: Bhima Super and N-2-4-1 type varieties. Rabi: Bhima Raj, Bhima Dark Red, Agrifound Dark Red and Agrifound Light Red. Arka Kalyan and Arka Niketan are also popular. Always choose a variety matched to the season — kharif and rabi varieties are not interchangeable.",
+      "soil_preparation": "Onion suits sandy loam, loamy, red loam and clay loam soils with pH 6.0–7.5. Loose, well-drained soil with plenty of organic matter gives the best bulb shape. Avoid heavy, waterlogging soils.",
+      "land_preparation": "Plough twice, harrow and form raised beds about 1.2 m wide with furrows for drainage. Incorporate well-rotted farmyard manure. Fine, clod-free beds give even bulb development.",
+      "seed_selection": "Use certified seed of a season-appropriate variety, ideally not older than one year. For one acre, 3–4 kg seed is enough for the nursery. Check germination and avoid seed from unknown sources.",
+      "seed_treatment": "Treat seed with a recommended bio-fungicide or fungicide as per label before sowing the nursery. This reduces damping off and improves seedling stand.",
+      "sowing_method": "Raise the nursery on raised beds and transplant 40–45 day old seedlings at 15 × 10 cm in the evening. Trim the seedling tops slightly and plant 2–3 cm deep. Transplanting late leads to bolting and small bulbs.",
+      "spacing": "15 cm between rows and 10 cm between plants. Dense planting gives small bulbs; wider spacing gives larger bulbs and fewer bolters.",
+      "irrigation_schedule": "Keep the nursery and transplanted crop moist. Onion has shallow roots, so frequent light irrigations are better than heavy flooding. Provide irrigation at bulb initiation and bulb development, then stop 10–15 days before harvest. Drip irrigation with fertigation saves water and improves uniformity.",
+      "nutrient_management": "Apply farmyard manure plus a soil-test-based dose — typical per acre: N 40–48 kg, P2O5 24–32 kg, K2O 32–40 kg and sulphur 8–12 kg. Stop nitrogen once bulbs begin to form to improve storage quality.",
+      "fertilizer_guidance": "Apply full phosphorus, potassium, sulphur and half the nitrogen as basal. Top-dress the remaining nitrogen in two splits at 25–30 days and 45–50 days after transplanting. Avoid late nitrogen and excess irrigation.",
+      "weed_management": "Onion is a poor competitor against weeds. Hand-weed at 20–25 days, 40–45 days and as needed, taking care not to damage shallow roots. Mulching or a recommended herbicide per label reduces labour.",
+      "pest_management": "Thrips are the main pest — they rasp leaves, causing silvery streaks, curled tips and stunted bulbs. Scout by inspecting leaf whorls, use blue sticky traps, and avoid excess nitrogen. Use recommended products only when thrips cross local thresholds, rotating modes of action and following label directions.",
+      "disease_prevention": "Purple blotch, Stemphylium blight, downy mildew, basal rot and neck rot are important. Use clean seed, treated nursery, rotation with cereals, avoid overhead irrigation late in the season, and cure bulbs thoroughly. Remove rotting bulbs from storage promptly.",
+      "growth_stages": "Nursery (0–40 days) → transplanting and establishment (0–15 days after transplanting) → vegetative growth (15–45 days) → bulb formation (45–80 days) → maturity (85–110 days) → harvest (100–130 days, longer in rabi).",
+      "harvesting_methods": "Harvest when 50–60% of tops fall over and necks begin to dry. Lift bulbs carefully with a spade or by pulling, keeping 2–3 cm of neck and roots. Avoid bruising — bruised bulbs rot in storage.",
+      "post_harvest_handling": "Cure bulbs in shade for 2–3 weeks until necks shrivel and outer scales turn papery. Remove thick-necked, split and damaged bulbs. Grade by size before sale or storage.",
+      "storage": "Store cured bulbs in a dry, ventilated onion storage structure or well-ventilated room in net bags or racks, not on the floor. Inspect every two weeks and remove rotting bulbs. Good storage lets you sell over several weeks instead of at harvest-time lows.",
+      "selling_guidance": "Onion prices follow supply cycles closely — heavy arrivals at harvest push prices down, and lean months often pay more. Compare mandi prices, arrivals and your storage losses before deciding how much to sell now and how much to hold."
+    }
+  },
+  {
+    "slug": "potato",
+    "name": "Potato",
+    "local_names": ["Aloo", "Batata", "Urulaikizhangu", "Aalugadde"],
+    "category": "Vegetable",
+    "commodity": "Potato",
+    "default_variety": "Local",
+    "image": "/images/crops/potato.jpg",
+    "description": "A cool-season tuber crop grown mainly in the rabi season. It gives high yields per acre when seed, irrigation and blight management are right.",
+    "soil_types": ["sandy_loam", "loamy", "red"],
+    "ph_min": 5.5, "ph_max": 7.0,
+    "temp_min_c": 15, "temp_max_c": 25,
+    "rainfall_min_mm": 400, "rainfall_max_mm": 600,
+    "water_requirement": "medium",
+    "irrigation_critical": ["Planting", "Tuber initiation", "Tuber bulking"],
+    "duration_min_days": 80, "duration_max_days": 110,
+    "seasons": ["rabi", "zaid"],
+    "sowing_window": "October–November (rabi plains); January–February (zaid, short duration)",
+    "harvest_window": "January–March (rabi); May–June (zaid)",
+    "input_cost_min": 28000, "input_cost_max": 45000,
+    "yield_min": 80, "yield_max": 120,
+    "yield_note": "Fresh tubers in quintals per acre with healthy seed tubers and timely blight control. Seed cost is a large share of input cost.",
+    "risks": ["Late blight can destroy the crop within a week in cool, humid weather", "Seed tuber cost and availability; degenerated seed reduces yield", "Heat at the end of the season and stored-potato price crashes"],
+    "states": ["Uttar Pradesh", "West Bengal", "Bihar", "Gujarat", "Madhya Pradesh", "Punjab", "Haryana", "Karnataka", "Assam", "Chhattisgarh", "Jharkhand", "Uttarakhand"],
+    "npk_note": "Typical guidance (per acre): N 60–72 kg, P2O5 32–40 kg, K2O 40–48 kg, plus FYM. Apply full P and K and half N as basal; top-dress the rest N at first earthing up. Excess nitrogen delays tuber maturity.",
+    "seed_rate": "8–10 quintals of healthy seed tubers per acre (35–45 mm size), depending on spacing.",
+    "spacing": "60 cm between ridges and 20–25 cm between tubers; plant 5–7 cm deep on ridges.",
+    "varieties": ["Kufri Bahar / Kufri Pukhraj (plains, early)", "Kufri Jyoti (widely adapted, late blight tolerant)", "Kufri Chipsona-1 / Chipsona-3 (processing)", "Kufri Sindhuri / Kufri Chandramukhi", "State-recommended seed from cold-store or breeder seed"],
+    "stages": [
+      {"name": "Land preparation & seed", "start_day": -14, "end_day": -1, "tasks": [
+        {"title": "Prepare ridges with well-rotted FYM and basal fertiliser", "category": "land_preparation", "offset_days": -7, "description": "Potato tubers need loose, well-drained ridges. Mix FYM and basal NPK into the ridge."},
+        {"title": "Arrange certified seed tubers and treat as per label", "category": "sowing", "offset_days": -3, "description": "Use healthy, sprouted seed tubers from a reliable source. Treat against dry rot and black scurf as per label."}
+      ]},
+      {"name": "Planting & emergence", "start_day": 0, "end_day": 15, "tasks": [
+        {"title": "Plant seed tubers 5–7 cm deep on ridges", "category": "sowing", "offset_days": 0, "description": "Plant with the sprout facing up, 20–25 cm apart. Keep 60 cm between ridges."},
+        {"title": "Irrigate lightly after planting if soil is dry", "category": "irrigation", "offset_days": 4, "description": "Light irrigation helps uniform emergence; do not flood the ridges."}
+      ]},
+      {"name": "Vegetative growth", "start_day": 16, "end_day": 35, "tasks": [
+        {"title": "First earthing-up and nitrogen top-dress at 25–30 days", "category": "nutrient", "offset_days": 26, "description": "Apply the remaining nitrogen and cover the base of plants with soil from furrows."},
+        {"title": "Scout for aphids, whitefly and early blight", "category": "pest", "offset_days": 32, "description": "Check undersides of leaves and lower foliage for pests and brown target-like spots."}
+      ]},
+      {"name": "Tuber initiation & bulking", "start_day": 36, "end_day": 70, "tasks": [
+        {"title": "Irrigate at tuber initiation and keep soil uniformly moist", "category": "irrigation", "offset_days": 45, "description": "Moisture stress now reduces the number of tubers. Light, frequent irrigation is best."},
+        {"title": "Second earthing-up and monitor for late blight", "category": "disease", "offset_days": 52, "description": "Late blight appears as water-soaked dark patches with white growth on leaf margins in cool, humid weather."},
+        {"title": "Scout for potato tuber moth and aphids", "category": "pest", "offset_days": 60, "description": "Look for leaf mines and check near the ridge base for tuber moth damage."}
+      ]},
+      {"name": "Maturity & harvest", "start_day": 71, "end_day": 95, "tasks": [
+        {"title": "Stop irrigation 10–12 days before harvest", "category": "irrigation", "offset_days": 82, "description": "This helps skin set and reduces damage during harvest."},
+        {"title": "Harvest when foliage yellows and skin does not peel", "category": "harvest", "offset_days": 88, "description": "Harvest in dry weather, preferably in the morning. Avoid bruising tubers."}
+      ]},
+      {"name": "Post-harvest & marketing", "start_day": 96, "end_day": 115, "tasks": [
+        {"title": "Cure tubers in shade, grade and remove damaged ones", "category": "post_harvest", "offset_days": 96, "description": "Cure for 10–15 days in a shaded, ventilated place before storage or sale."},
+        {"title": "Check mandi prices and sell grade-wise", "category": "market", "offset_days": 102, "description": "Compare nearby mandis and cold-store release prices before selling."}
+      ]}
+    ],
+    "guide": {
+      "introduction": "Potato is a cool-season tuber crop grown mainly in rabi across the Indo-Gangetic plains and in some zaid areas. It gives high yields per acre, but seed cost is high and late blight can destroy a crop quickly, so timely action matters.",
+      "suitable_varieties": "Kufri Bahar, Kufri Pukhraj, Kufri Jyoti (late blight tolerant), Kufri Sindhuri, Kufri Chandramukhi and processing types like Kufri Chipsona-1 and Chipsona-3. Use certified seed tubers from a reliable cold store or breeder seed source, matched to your sowing date.",
+      "soil_preparation": "Potato does best on sandy loam, loamy and red loam soils with pH 5.5–7.0. Loose, well-drained soil rich in organic matter gives smooth, well-shaped tubers. Avoid waterlogged or heavy soils.",
+      "land_preparation": "Plough and harrow to a fine tilth, then form ridges about 60 cm apart. Mix well-rotted farmyard manure and the basal fertiliser into the ridges. Ridges help drainage and keep tubers from greening.",
+      "seed_selection": "Seed tubers are the biggest input cost. Use healthy, certified seed tubers of 35–45 mm size with at least two sprouts, bought from a reliable source. Reject shrivelled, rotting or heat-exposed tubers.",
+      "seed_treatment": "Treat seed tubers with a recommended fungicide or bio-agent as per label against dry rot, black scurf and common scab. Dry treated tubers in shade before planting. Never use treated tubers for food.",
+      "sowing_method": "Plant seed tubers 5–7 cm deep on ridges with sprouts facing up, 20–25 cm apart, in October–November for rabi plains. In zaid, plant in January–February and choose short-duration varieties.",
+      "spacing": "60 cm between ridges and 20–25 cm between tubers. Closer spacing gives more small tubers; wider spacing gives larger tubers.",
+      "irrigation_schedule": "Irrigate lightly after planting, then keep the ridges uniformly moist. Critical stages are tuber initiation (about 30–35 days) and tuber bulking. Light, frequent irrigations are better than heavy flooding. Stop irrigation 10–12 days before harvest.",
+      "nutrient_management": "Apply farmyard manure plus a soil-test-based dose — typical per acre: N 60–72 kg, P2O5 32–40 kg and K2O 40–48 kg. Excess nitrogen delays maturity and reduces storage life.",
+      "fertilizer_guidance": "Apply full phosphorus and potassium and half the nitrogen as basal in the ridges. Top-dress the remaining nitrogen at the first earthing-up (25–30 days). Cover fertiliser with soil to prevent greening and loss.",
+      "weed_management": "Earthing-up at 25–30 days buries most small weeds and supports the ridges. Hand-weed between ridges if needed. A recommended pre-emergence herbicide per label can be used where labour is scarce.",
+      "pest_management": "Aphids, whitefly, cutworms, potato tuber moth and mites are the main pests. Use yellow sticky traps and pheromone traps for tuber moth, and keep the field free of infected debris. Use recommended products only when pest levels cross local thresholds, following label doses and waiting periods. Avoid spraying during strong wind or just before harvest.",
+      "disease_prevention": "Late blight is the most dangerous disease — it spreads rapidly in cool, humid, foggy or drizzly weather. Early blight, black scurf, common scab and viruses also occur. Use healthy seed, resistant varieties, balanced nitrogen and well-drained ridges. In blight-favourable weather, ask your KVK immediately for a protective spray schedule and follow label instructions strictly.",
+      "growth_stages": "Planting and emergence (0–15 days) → vegetative growth (15–35 days) → tuber initiation (35–50 days) → tuber bulking (50–80 days) → maturity (80–100 days) → harvest (80–110 days depending on variety and season).",
+      "harvesting_methods": "Harvest when the foliage yellows and dies and the skin does not peel easily. Stop irrigation 10–12 days before harvest. Lift tubers in dry weather, preferably in the morning, and avoid cuts and bruises.",
+      "post_harvest_handling": "Cure tubers in a shaded, ventilated place for 10–15 days so the skin hardens. Remove damaged, green or rotting tubers. Grade by size before storage or sale — graded lots fetch better prices.",
+      "storage": "For table potatoes, store in a cool, dark, ventilated store or a cold store. For seed potatoes, cold storage around 2–4°C with proper ventilation is needed. Inspect regularly for rotting, sprouting and greening. Never store potatoes in light — greened tubers are unfit for eating.",
+      "selling_guidance": "Potato prices often fall during peak harvest (January–March) and rise later when stored stocks decline. If you have storage, compare the cost of storage losses with the expected price gain. Check nearby mandi prices, cold-store release prices and the forecast before deciding when to sell."
+    }
+  },
+  {
+    "slug": "chilli",
+    "name": "Chilli (Red Chilli)",
+    "local_names": ["Mirchi", "Menasinakai", "Molzhai", "Lanka"],
+    "category": "Vegetable",
+    "commodity": "Chilli",
+    "default_variety": "Teja",
+    "image": "/images/crops/chilli.jpg",
+    "description": "A long-duration spice crop grown for green and dry red chillies. Guntur in Andhra Pradesh is India's main chilli market.",
+    "soil_types": ["red", "sandy_loam", "loamy", "black", "clay_loam"],
+    "ph_min": 6.0, "ph_max": 7.0,
+    "temp_min_c": 20, "temp_max_c": 32,
+    "rainfall_min_mm": 600, "rainfall_max_mm": 1000,
+    "water_requirement": "medium",
+    "irrigation_critical": ["Transplanting", "Flowering", "Fruit development"],
+    "duration_min_days": 150, "duration_max_days": 180,
+    "seasons": ["kharif", "rabi"],
+    "sowing_window": "Nursery: May–June (kharif), Sep–Oct (rabi)",
+    "harvest_window": "Green: 60–75 days after transplanting; Dry red: 120–160 days",
+    "input_cost_min": 30000, "input_cost_max": 48000,
+    "yield_min": 8, "yield_max": 12,
+    "yield_note": "Dry chilli in quintals per acre. Green chilli yields are much higher (about 35–60 q/acre) but prices are lower. Thrips and murda complex can cause heavy losses.",
+    "risks": ["Thrips, mites and leaf curl complex (murda) in dry weather", "Anthracnose (fruit rot) and dieback in humid weather", "Price and colour quality differences between varieties"],
+    "states": ["Andhra Pradesh", "Telangana", "Karnataka", "Tamil Nadu", "Maharashtra", "Madhya Pradesh", "Odisha", "West Bengal", "Gujarat", "Rajasthan"],
+    "npk_note": "Typical guidance (per acre): N 48–60 kg, P2O5 24–32 kg, K2O 32–40 kg, plus FYM and sulphur where deficient. Apply full P, K and half N basal; split remaining N at 30 and 60 days after transplanting. Micronutrients (zinc, boron) help fruit set.",
+    "seed_rate": "150–200 g hybrid seed per acre for nursery (about 8,000–10,000 seedlings).",
+    "spacing": "60 cm between rows and 45 cm between plants; raised beds with drip and mulch where possible.",
+    "varieties": ["Teja (Guntur Sannam type, high pungency)", "Byadgi Kaddi / Dabbi (low pungency, high colour, Karnataka)", "Arka Meghana / Arka Harita (IIHR hybrids)", "LCA-334 / LCA-353 (Andhra Pradesh)", "State-recommended hybrids tolerant to thrips and viruses"],
+    "stages": [
+      {"name": "Nursery & land preparation", "start_day": -28, "end_day": -1, "tasks": [
+        {"title": "Raise nursery with treated seed (32–35 days before transplanting)", "category": "sowing", "offset_days": -28, "description": "Use raised beds or pro-trays with clean media. Cover with shade net and manage whitefly, thrips and mites from day one."},
+        {"title": "Prepare raised beds with FYM and basal dose", "category": "land_preparation", "offset_days": -6, "description": "Chilli is sensitive to waterlogging. Form raised beds with good drainage."}
+      ]},
+      {"name": "Transplanting & establishment", "start_day": 0, "end_day": 15, "tasks": [
+        {"title": "Transplant 30–35 day old seedlings at 60 × 45 cm", "category": "sowing", "offset_days": 0, "description": "Transplant in the evening and irrigate immediately. Discard weak or virus-infected seedlings."},
+        {"title": "Irrigate and fill gaps within a week", "category": "irrigation", "offset_days": 4, "description": "Keep the beds moist until seedlings establish."}
+      ]},
+      {"name": "Vegetative growth", "start_day": 16, "end_day": 45, "tasks": [
+        {"title": "Weed, earth up and top-dress nitrogen", "category": "nutrient", "offset_days": 26, "description": "Remove weeds and apply the first nitrogen top-dress in moist soil."},
+        {"title": "Scout for thrips, mites and leaf curl", "category": "pest", "offset_days": 36, "description": "Thrips cause upward curling and silvery streaks; mites cause downward curling and bronzing. Record counts."}
+      ]},
+      {"name": "Flowering & fruit set", "start_day": 46, "end_day": 80, "tasks": [
+        {"title": "Provide irrigation at flowering and fruit set; avoid water stress", "category": "irrigation", "offset_days": 52, "description": "Moisture stress at flowering causes flower drop. Drip irrigation is ideal."},
+        {"title": "Monitor for thrips, fruit borer and dieback", "category": "pest", "offset_days": 60, "description": "Check flowers and young fruits for borer holes and dieback from branch tips."},
+        {"title": "Remove virus-infected plants early", "category": "disease", "offset_days": 68, "description": "Uproot plants showing leaf curl and mosaic and carry them out of the field."}
+      ]},
+      {"name": "Fruit development & picking", "start_day": 81, "end_day": 135, "tasks": [
+        {"title": "Pick green chilli at the right maturity if selling green", "category": "harvest", "offset_days": 86, "description": "Pick full-sized green fruits every 5–7 days for the fresh market."},
+        {"title": "Continue picking and monitor anthracnose", "category": "harvest", "offset_days": 105, "description": "For red chilli, allow fruits to ripen. Anthracnose causes sunken circular spots with pinkish spore masses."},
+        {"title": "Scout for thrips and mites during dry spells", "category": "pest", "offset_days": 112, "description": "Dry weather favours thrips and mites — check undersides of leaves every week."}
+      ]},
+      {"name": "Final harvest, drying & sale", "start_day": 136, "end_day": 175, "tasks": [
+        {"title": "Final picking and dry red chilli on clean tarpaulin", "category": "post_harvest", "offset_days": 138, "description": "Pick ripe red fruits with stalks and dry on tarpaulin or clean floor, not on bare soil."},
+        {"title": "Grade and store at safe moisture", "category": "post_harvest", "offset_days": 146, "description": "Remove stalks, damaged and discoloured fruits; dry to 10–12% moisture."},
+        {"title": "Compare Guntur and local mandi prices", "category": "market", "offset_days": 150, "description": "Colour, pungency and variety decide the price. Compare mandis before selling."}
+      ]}
+    ],
+    "guide": {
+      "introduction": "Chilli is a long-duration spice crop grown for green and dry red fruit. Andhra Pradesh, Telangana, Karnataka and Tamil Nadu are major producers. It rewards careful nursery management, thrips and mite control, and clean drying.",
+      "suitable_varieties": "Teja and other Guntur Sannam types are high-pungency varieties for Andhra Pradesh. Byadgi Kaddi and Dabbi are low-pungency, high-colour types from Karnataka. Arka Meghana, Arka Harita, LCA-334 and LCA-353 are also grown. Pick a variety suited to your market and with tolerance to thrips and viruses.",
+      "soil_preparation": "Chilli suits red loam, sandy loam, loamy, black and clay loam soils with pH 6.0–7.0. It is sensitive to waterlogging and salinity. Add farmyard manure and form raised beds with good drainage.",
+      "land_preparation": "Plough and harrow, then form raised beds about 1–1.2 m wide. Drip irrigation with plastic mulch is highly recommended — it saves water, reduces weeds and keeps fruit clean.",
+      "seed_selection": "Use fresh hybrid or variety seed from a licensed source and check the packing date. For one acre, 150–200 g of seed is enough for the nursery. Buy seed with tolerance to the viruses and thrips prevalent in your area.",
+      "seed_treatment": "Treat seed with a recommended bio-fungicide or fungicide as per label before sowing. Raise the nursery under a shade net and manage sucking pests from the first week, because viruses caught in the nursery stay for the whole season.",
+      "sowing_method": "Sow in raised nursery beds or pro-trays and transplant 30–35 day old seedlings in the evening at 60 × 45 cm. Discard weak, yellow or curled seedlings. Transplanting on a cloudy day or in the evening reduces shock.",
+      "spacing": "60 cm between rows and 45 cm between plants. Staking or a simple trellis prevents lodging when the crop is loaded with fruit.",
+      "irrigation_schedule": "Chilli cannot tolerate waterlogging or drought. Irrigate lightly at transplanting, then at flowering and fruit development. Drip irrigation with mulch is best. Avoid irrigation during heavy rain and drain the field immediately after rain.",
+      "nutrient_management": "Apply farmyard manure plus a soil-test-based dose — typical per acre: N 48–60 kg, P2O5 24–32 kg and K2O 32–40 kg. Split nitrogen into three doses. Zinc, boron and magnesium sprays can help fruit set if deficiencies appear.",
+      "fertilizer_guidance": "Apply full phosphorus and potassium and half the nitrogen as basal. Top-dress the remaining nitrogen at about 30 and 60 days after transplanting. Through drip, apply water-soluble fertilisers in small weekly doses as per recommendation.",
+      "weed_management": "Keep the beds weed-free, especially in the first 6 weeks. Hand-weeding at 25–30 days and 50–55 days, plus mulching, keeps the bed clean and reduces pest habitat.",
+      "pest_management": "Thrips, mites and the leaf curl complex are the biggest threats. Monitor with blue and yellow sticky traps and inspect leaf undersides weekly. Grow border rows of maize or sorghum as barriers for thrips, avoid excess nitrogen, and remove virus-infected plants. Use recommended acaricides or insecticides only when counts cross local thresholds, rotating modes of action and following label doses and waiting periods strictly.",
+      "disease_prevention": "Anthracnose (fruit rot), dieback, powdery mildew, bacterial wilt and viruses are common. Use tolerant varieties, clean seed, raised beds and crop rotation. Remove infected plants and fallen fruits, avoid overhead irrigation, and keep the field free of solanaceous weeds.",
+      "growth_stages": "Nursery (30–35 days) → transplanting and establishment (0–15 days after transplanting) → vegetative growth (15–45 days) → flowering and fruit set (45–70 days) → fruit development and picking (70–120 days) → dry chilli harvest (120–160 days).",
+      "harvesting_methods": "For green chilli, pick full-sized green fruits every 5–7 days. For dry red chilli, pick fully ripe red fruits with stalks in several rounds. Harvest in dry weather to avoid fruit rot.",
+      "post_harvest_handling": "Dry red chillies on clean tarpaulin or a clean threshing floor for 8–12 days until moisture is 10–12%. Remove stalks, damaged and mouldy fruits. Sort by colour and size before packing in clean jute or woven bags.",
+      "storage": "Store dried chillies in a dry, ventilated room on wooden pallets. Keep bags away from walls and inspect for moisture and insects every two weeks. Well-dried chillies with proper grading store for months.",
+      "selling_guidance": "Chilli prices depend on variety, colour, pungency, moisture and stalks. Guntur is the main reference market for Teja; Byadgi prices are quoted in Karnataka markets. Compare prices, grades and arrivals before selling, and consider storing well-dried, graded produce if prices are at a seasonal low."
+    }
+  }
+]

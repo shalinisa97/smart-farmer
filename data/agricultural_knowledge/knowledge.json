@@ -1,0 +1,120 @@
+{
+  "_meta": {
+    "description": "General agriculture knowledge base used for retrieval-augmented answers in the Smart Farmer Assistant. Compiled from widely published Indian extension guidance (ICAR, SAUs, KVKs, IMD, Agmarknet concepts). It is a study/demo knowledge base, not a substitute for local expert advice.",
+    "disclaimer": "Always confirm pesticide choice and dose with a qualified extension officer or KVK and follow the product label."
+  },
+  "documents": [
+    {
+      "id": "soil_types",
+      "title": "Understanding soil types and what they mean for crop choice",
+      "category": "Soil",
+      "tags": ["soil", "soil type", "clay", "sandy", "loam", "black soil", "red soil", "laterite", "organic matter"],
+      "content": "Sandy soils drain fast and hold little water, so they suit short-duration, drought-tolerant crops and need frequent light irrigation and organic matter. Sandy loam and loam are the most versatile soils for cereals, pulses and vegetables. Clay loam and clay hold water well and suit paddy, but they drain slowly and can waterlog crops like tomato, maize and pulses. Black (regur) soils are clay-rich, retain moisture and crack on drying — they suit cotton, soybean, chickpea and rabi sorghum. Red loams are well-drained and suit groundnut, ragi, pulses and vegetables. Laterite soils are acidic and low in fertility, so they need lime and organic matter. Adding farmyard manure, compost or green manure improves almost every soil type. Soil type alone does not tell you fertility or pH — a soil test is the reliable way to know those."
+    },
+    {
+      "id": "soil_ph",
+      "title": "Soil pH: why it matters and how to manage it",
+      "category": "Soil",
+      "tags": ["ph", "acidic", "alkaline", "saline", "lime", "gypsum", "soil test"],
+      "content": "Soil pH measures acidity or alkalinity on a 0–14 scale; most crops grow best between pH 6.0 and 7.5. Below pH 6.0 (acidic soils, common in high-rainfall areas and laterite soils) phosphorus becomes less available and aluminium can harm roots; lime application based on a soil test raises pH. Above pH 8.0 (alkaline or sodic soils, common in parts of Gujarat, Rajasthan, Haryana and western UP) zinc and iron become less available; gypsum and organic matter help reclaim sodic soils. pH is best measured with a soil test at a laboratory or KVK. GPS location or a soil app on a phone cannot measure pH; the value must come from a soil test or be entered by the farmer. If you do not know your pH, leave it blank in Smart Farmer — the recommendation engine will treat it as unknown instead of assuming a value."
+    },
+    {
+      "id": "irrigation_methods",
+      "title": "Irrigation methods and how to choose",
+      "category": "Irrigation",
+      "tags": ["irrigation", "drip", "sprinkler", "flood", "furrow", "water", "saving water", "mulch"],
+      "content": "Flood irrigation is common for paddy and sugarcane but uses the most water. Furrow irrigation suits row crops like maize, cotton, potato and vegetables on raised beds. Drip irrigation delivers water and water-soluble fertiliser directly to the root zone, saving 30–50% water and improving yields in wide-row crops such as tomato, chilli, cotton, banana and sugarcane. Sprinkler irrigation suits close-grown cereals, pulses and groundnut, but avoid sprinkling in the evening or during humid, foggy weather because wet leaves increase fungal disease. Mulching with crop residue or plastic film reduces evaporation and weeds. Irrigate at the critical stages of each crop: flowering and grain or fruit filling are almost always the most sensitive. Light, frequent irrigations are usually better than heavy flooding, except for paddy, which needs standing water at specific stages."
+    },
+    {
+      "id": "fertilizer_basics",
+      "title": "Fertiliser basics, nutrient roles and safe practice",
+      "category": "Nutrients",
+      "tags": ["fertilizer", "fertiliser", "urea", "dap", "npk", "nitrogen", "phosphorus", "potassium", "zinc", "sulphur", "fym", "compost", "organic"],
+      "content": "Plants need nitrogen (N) for leafy growth, phosphorus (P) for roots and early establishment, and potassium (K) for grain filling, fruit quality and stress tolerance. Urea supplies about 46% N, single super phosphate (SSP) supplies P plus sulphur and calcium, DAP supplies both N and P, and muriate of potash (MOP) supplies K. Apply fertiliser based on a soil test and the recommended dose for your crop. Phosphorus, potassium and half of the nitrogen are usually applied as a basal dose at sowing; the remaining nitrogen is top-dressed in splits at active growth stages. Always apply urea in moist soil and avoid broadcasting on standing water or wet leaves. Excess nitrogen makes crops lush, delays maturity and attracts sucking pests and diseases. Farmyard manure and compost add organic matter and micronutrients; apply well-rotted manure only. Zinc deficiency is common in high-pH soils and shows as rusty or pale bands on young leaves."
+    },
+    {
+      "id": "seed_treatment",
+      "title": "Seed selection, treatment and safe handling",
+      "category": "Seeds",
+      "tags": ["seed", "seed treatment", "certified seed", "germination", "trichoderma", "rhizobium", "biofertiliser", "nursery"],
+      "content": "Use certified seed from a licensed dealer, check the lot number, packing date and germination percentage, and keep the bill. Treat seed with recommended biofertilisers such as Rhizobium for pulses and phosphate-solubilising bacteria, and bio-fungicides such as Trichoderma-based products, strictly as per the label. Treated seed protects young seedlings against seed and soil-borne diseases, improves nodulation in pulses and is cheap insurance. Treat seed in the shade, dry it before sowing, and never use treated seed for food or feed. Store treated seed separately and wash hands after handling. Never mix seed with fertiliser or pesticides unless the product label explicitly allows it."
+    },
+    {
+      "id": "ipm",
+      "title": "Integrated Pest Management (IPM): scout first, spray last",
+      "category": "Crop protection",
+      "tags": ["pest", "insect", "ipm", "scouting", "pheromone trap", "yellow sticky trap", "neem", "natural enemies", "threshold"],
+      "content": "Integrated Pest Management means combining several methods before relying on chemicals. First, scout the field weekly: inspect 20 plants in 5 different spots, count pests and damage, and record what you see. Use pheromone traps for moths such as fruit borer, pink bollworm and fall armyworm, and yellow or blue sticky traps for whitefly, thrips and aphids. Conserve natural enemies like ladybird beetles, spiders, lacewings and parasitic wasps by avoiding unnecessary broad-spectrum sprays. Hand-pick egg masses and larvae in small plots, remove and destroy heavily infested shoots, and keep field borders and weeds clean. Use neem-based or microbial products as per label for low pest levels. Chemical pesticides should be the last step, chosen with advice from a KVK or extension officer when pest numbers cross the local action threshold; always read the label and follow its dose, protective equipment and waiting period before harvest. Never prepare a random pesticide cocktail or increase the dose beyond the label."
+    },
+    {
+      "id": "pesticide_safety",
+      "title": "Safe and legal use of crop protection products",
+      "category": "Crop protection",
+      "tags": ["pesticide", "spray", "dose", "dosage", "insecticide", "fungicide", "safety", "label", "waiting period", "safe"],
+      "content": "Smart Farmer does not give pesticide doses or product recommendations because the correct choice depends on the crop, pest, stage, local resistance and the product registered for that use. Always check the product label: it lists approved crops and pests, the correct dose, the waiting period before harvest and safety precautions. Buy only from licensed dealers and keep the bill. Wear a mask, full sleeves, gloves and footwear while spraying; spray in the cool morning or evening, with the wind at your back, and never eat, drink or smoke while handling pesticides. Do not mix two or more pesticides unless the label or a KVK explicitly advises it. Keep children and animals away from a sprayed field for at least the period on the label. After spraying, wash hands and clothes thoroughly and store leftover chemicals in a locked place away from food. For serious or spreading problems, consult your local Krishi Vigyan Kendra (KVK) or agriculture officer before spraying."
+    },
+    {
+      "id": "yellow_leaves",
+      "title": "Why are crop leaves turning yellow?",
+      "category": "Crop health",
+      "tags": ["yellow", "yellowing", "chlorosis", "leaves", "nutrient", "nitrogen", "water", "disease"],
+      "content": "Yellowing of leaves has several common causes and the pattern helps you narrow it down. Uniform yellowing of older leaves first usually points to nitrogen deficiency. Yellowing between veins on young leaves with green veins suggests zinc or iron deficiency, common in high-pH soils. Yellowing with wilting in patches, especially in wet soil, suggests root damage, waterlogging or wilt disease. Yellow mosaic patches spread by whitefly indicate viral disease such as yellow mosaic in pulses. Yellowing of lower leaves with tiny insects or sticky honeydew points to sucking pests. Over-irrigation and waterlogging starve roots of oxygen and cause yellowing in low patches. Check root zone moisture, look at the underside of leaves for pests and compare healthy and affected plants before applying anything. A soil test and a KVK visit give the most reliable answer for your field."
+    },
+    {
+      "id": "crop_rotation",
+      "title": "Crop rotation and soil health",
+      "category": "Soil",
+      "tags": ["rotation", "soil health", "pulse", "nitrogen fixation", "green manure", "residue", "intercrop"],
+      "content": "Growing the same crop on the same field every season builds up pests and diseases and depletes specific nutrients. Rotating cereals with pulses (chickpea, green gram, pigeon pea, groundnut, soybean) adds nitrogen through root nodules and breaks disease cycles. Deep-rooted crops like cotton or maize can follow shallow-rooted vegetables. Many farmers in India follow cereal–pulse–oilseed rotations, such as paddy–chickpea, maize–wheat–green gram or cotton–wheat–green gram. Include a legume or green manure crop at least once a year, return crop residue where possible and add farmyard manure regularly. Avoid growing the same solanaceous crop (tomato, potato, chilli, brinjal) on the same field without a break of at least 2–3 years."
+    },
+    {
+      "id": "weather_advisories",
+      "title": "How to use weather forecasts and advisories for farming decisions",
+      "category": "Weather",
+      "tags": ["weather", "rain", "forecast", "heavy rainfall", "drought", "heat", "cold", "wind", "humidity", "advisory", "imd"],
+      "content": "Weather forecasts are most useful when combined with your crop and its growth stage. Apply urea or other fertilisers before forecast rain, not just before heavy rain that can wash it away or after it when the soil is waterlogged. Skip irrigation if substantial rain is expected in the next 24–48 hours. Heavy rain (roughly 25–50 mm in a day, and especially more than 50 mm) can waterlog fields: open drains beforehand, avoid sowing right before rain and be ready to drain low spots. High temperatures above 36–38°C at flowering or fruit set cause flower drop and poor grain filling; give light irrigation and mulch. Cool, humid weather with dew, fog or drizzle is the time to watch for fungal diseases such as blast, blight and rust. Strong winds can lodge tall crops and damage banana or papaya; stake plants and delay spraying. Forecasts beyond 5–7 days are less certain, so re-check them daily and follow IMD and local agriculture department warnings."
+    },
+    {
+      "id": "market_terms",
+      "title": "Understanding mandi prices: modal price, arrivals and price movements",
+      "category": "Markets",
+      "tags": ["market", "mandi", "modal price", "minimum price", "maximum price", "arrivals", "agmarknet", "apmc", "price", "quintal"],
+      "content": "In mandi price reports, the minimum and maximum prices are the lowest and highest rates paid for a commodity that day, and the modal price is the rate at which the largest number of transactions took place. The modal price is the most useful single reference, but it is not a guaranteed price for every farmer — quality, moisture, variety, lot size and bargaining all affect the actual rate. Prices are usually quoted per quintal (100 kg). Arrivals mean the quantity of the commodity brought to the market; large arrivals often soften prices and low arrivals can support them, but arrivals alone do not prove why prices moved. Compare nearby markets using estimated net realisation: modal price minus transport, loading/unloading and market charges. Check moisture and quality norms before selling. AGMARKNET (Agmarknet.nic.in) and data.gov.in publish daily mandi prices; e-NAM is the national online trading platform in participating mandis. Always verify the final price with the mandi or trader before committing a sale."
+    },
+    {
+      "id": "price_change",
+      "title": "How percentage price change and trend labels work",
+      "category": "Markets",
+      "tags": ["percentage", "change", "rising", "falling", "stable", "trend", "formula"],
+      "content": "Percentage change is calculated as ((Current Price − Previous Price) ÷ Previous Price) × 100. For example, if the previous modal price was ₹2,000 per quintal and the current price is ₹2,400, the change is +₹400, or +20%. Smart Farmer classifies the daily move using two configurable thresholds: a change within ±0.5% is called Stable, a change between 0.5% and 2% is Slightly rising or Slightly falling, and a change beyond ±2% is Rising or Falling. A single day's change can be noise; look at the 7-day, 30-day and seasonal trend together. Past trends never guarantee future prices."
+    },
+    {
+      "id": "forecast_limitations",
+      "title": "What price forecasts can and cannot tell you",
+      "category": "Markets",
+      "tags": ["forecast", "prediction", "machine learning", "mae", "rmse", "uncertainty", "selling", "price"],
+      "content": "Smart Farmer's price forecast is a statistical estimate from a machine learning model trained on past daily modal prices and market arrivals. It is validated on recent days the model has not seen, and its typical error is reported as MAE (average rupee error) and RMSE. Forecasts are shown as a range, not a single sure number, and the range widens with each day into the future. Forecasts cannot foresee sudden policy changes, export bans, unseasonal rain, transport strikes or a sudden glut, so they often miss sharp turns — precisely the moves that matter most to farmers. Never delay selling solely because a forecast expects a higher price. Consider your need for cash, storage losses, perishability and the cost of transport before holding produce."
+    },
+    {
+      "id": "selling_decisions",
+      "title": "Making a selling decision: storage, perishability and net price",
+      "category": "Markets",
+      "tags": ["selling", "sell", "storage", "perishable", "net price", "transport", "holding", "mandi", "profit"],
+      "content": "Before selling, estimate your net realisation: quantity × modal price, minus transport, loading/unloading, market charges and any commission. A nearby market with a slightly lower price can pay more than a distant market with a higher headline price once transport is deducted. Perishable crops like tomato and green vegetables lose value quickly, so a delay of a few days can wipe out a price gain. Storable crops such as grains, pulses and well-cured onion or potato give you the option to hold — but storage costs, weight loss, pest damage and the need for cash all matter. If you need cash for the next sowing or a family expense, selling a part of the produce now and holding part can balance risk. Selling in lots across a few weeks reduces the risk of hitting the lowest price day. Use price alerts to watch your target price instead of checking the mandi daily."
+    },
+    {
+      "id": "profit_calculation",
+      "title": "How to calculate your estimated profit from a harvest",
+      "category": "Markets",
+      "tags": ["profit", "revenue", "calculator", "cost", "expenses", "breakeven", "gross", "net"],
+      "content": "Gross revenue = Harvest quantity × Selling price. For example, 10 quintals at ₹2,400 per quintal gives ₹24,000. Selling expenses include transport, loading/unloading, market charges and commission; subtracting them gives net selling revenue — for example ₹24,000 − ₹1,500 = ₹22,500. Estimated profit = net selling revenue − cultivation expenses. If cultivation cost was ₹15,000, the estimated profit is ₹7,500. The break-even price is (cultivation expenses + selling expenses) ÷ quantity, the minimum average price you need to cover all costs. Keep a record of all expenses — seeds, fertiliser, labour, irrigation, plant protection and harvest charges — because memory usually underestimates costs. Remember that yield and price are estimates until the crop is harvested and sold."
+    },
+    {
+      "id": "kvk_support",
+      "title": "Where to get local expert help",
+      "category": "Support",
+      "tags": ["kvk", "expert", "extension", "krishi vigyan kendra", "agriculture officer", "help", "soil testing", "diagnosis"],
+      "content": "Krishi Vigyan Kendras (KVKs), set up by ICAR across districts, provide soil testing, seed and variety advice, pest and disease diagnosis, training and demonstration plots. Your state agriculture department's village extension worker or agriculture officer can also help. For suspected pesticide poisoning or an unusual outbreak, contact the KVK or agriculture officer immediately and, if needed, a doctor. For serious crop problems, carry a clear photograph of the affected plant, a sample of the diseased plant part in a paper bag and the field history (crop, sowing date, recent sprays and weather). Smart Farmer's suggestions are educational estimates and do not replace an on-the-ground expert diagnosis."
+    }
+  ]
+}

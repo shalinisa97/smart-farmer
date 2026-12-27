@@ -1,0 +1,154 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    @apply bg-white font-sans text-ink;
+    font-feature-settings: 'cv11', 'ss01';
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display text-coffee;
+  }
+  ::selection {
+    background: #e3cdb5;
+    color: #33241a;
+  }
+  :focus-visible {
+    outline: 2px solid #8a6448;
+    outline-offset: 2px;
+  }
+  input[type='number']::-webkit-outer-spin-button,
+  input[type='number']::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+  input[type='number'] {
+    -moz-appearance: textfield;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10;
+  }
+  .eyebrow {
+    @apply font-sans text-[11px] font-semibold uppercase tracking-[0.22em] text-clay;
+  }
+  .input-base {
+    @apply w-full rounded-xl border border-coffee-200 bg-white px-3.5 py-2.5 text-sm text-ink shadow-sm outline-none transition placeholder:text-ink-muted/60 focus:border-coffee-400 focus:ring-4 focus:ring-coffee-200/50 disabled:cursor-not-allowed disabled:bg-coffee-50 disabled:text-ink-muted;
+  }
+  .label-base {
+    @apply mb-1.5 block text-[13px] font-medium text-coffee;
+  }
+  .paper-grain {
+    background-image: theme('backgroundImage.paper-grain');
+  }
+  .hairline {
+    @apply border-t border-coffee-200/70;
+  }
+  .no-scrollbar {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .stat-number {
+    @apply font-display font-semibold tracking-tight text-coffee;
+    font-variant-numeric: tabular-nums;
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+  .text-pretty {
+    text-wrap: pretty;
+  }
+}
+
+/* Rich text (guide sections, chat markdown) */
+.rich-text {
+  @apply text-[15px] leading-relaxed text-ink;
+}
+.rich-text p + p {
+  margin-top: 0.6rem;
+}
+.rich-text strong {
+  @apply font-semibold text-coffee;
+}
+
+/* Leaflet */
+.leaflet-container {
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  background: #efe2d0;
+  z-index: 0;
+}
+.leaflet-control-attribution {
+  font-size: 10px !important;
+  background: rgba(255, 255, 255, 0.82) !important;
+  color: #6b5849 !important;
+}
+.leaflet-control-attribution a {
+  color: #5a3825 !important;
+}
+.leaflet-bar a {
+  color: #5a3825 !important;
+}
+.sf-pin {
+  background: transparent;
+  border: none;
+}
+.sf-pin-inner {
+  width: 30px;
+  height: 30px;
+  border-radius: 999px 999px 999px 4px;
+  transform: rotate(-45deg);
+  background: #5a3825;
+  border: 2.5px solid #f5ebdd;
+  box-shadow: 0 6px 14px rgba(42, 25, 16, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.sf-pin-inner span {
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+  background: #e3cdb5;
+  display: block;
+}
+.sf-pin-inner.is-origin {
+  background: #a1553a;
+}
+.sf-pin-inner.is-best {
+  background: #5f6c3f;
+}
+
+/* Subtle entrance for page sections (respects reduced motion) */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-rise {
+  animation: rise 0.45s ease-out both;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-rise,
+  .animate-fade-up {
+    animation: none !important;
+  }
+}

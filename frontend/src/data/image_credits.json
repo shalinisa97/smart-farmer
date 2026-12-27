@@ -1,0 +1,110 @@
+{
+  "crops/chickpea.jpg": {
+    "file": "crops/chickpea.jpg",
+    "title": "Chickpea field in Tamil Nadu JEG6266.jpg",
+    "author": "PJeganathan",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chickpea_field_in_Tamil_Nadu_JEG6266.jpg",
+    "query": "Chickpea field in Tamil Nadu"
+  },
+  "crops/onion.jpg": {
+    "file": "crops/onion.jpg",
+    "title": "Onion flowers.jpg",
+    "author": "Balajijagadesh",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Onion_flowers.jpg",
+    "query": "Onion field India"
+  },
+  "hero-farm.jpg": {
+    "file": "hero-farm.jpg",
+    "title": "Sunset at Paddy Field 20231002 174532.jpg",
+    "author": "Ramesh Kunnappully",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sunset_at_Paddy_Field_20231002_174532.jpg",
+    "query": "Paddy fields India sunset"
+  },
+  "crops/maize.jpg": {
+    "file": "crops/maize.jpg",
+    "title": "Maize crop in rural India.jpg",
+    "author": "Phil Bus",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Maize_crop_in_rural_India.jpg",
+    "query": "Maize field India"
+  },
+  "crops/green_gram.jpg": {
+    "file": "crops/green_gram.jpg",
+    "title": "Mung bean field 1.jpg",
+    "author": "Shanmugamp7",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mung_bean_field_1.jpg",
+    "query": "Mung bean field"
+  },
+  "crops/mustard.jpg": {
+    "file": "crops/mustard.jpg",
+    "title": "Mustard Growing in a Terraced Field in Ladakh, India (edit).jpg",
+    "author": "Chris Hunkeler from Carlsbad, California, USA Derivative work: UnpetitproleX",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mustard_Growing_in_a_Terraced_Field_in_Ladakh,_India_(edit).jpg",
+    "query": "Mustard field India"
+  },
+  "crops/cotton.jpg": {
+    "file": "crops/cotton.jpg",
+    "title": "Closeup image of a cotton field in Raichur Karnataka.jpg",
+    "author": "Nabina Chakraborty, WELL Labs",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Closeup_image_of_a_cotton_field_in_Raichur_Karnataka.jpg",
+    "query": "Cotton field India"
+  },
+  "crops/chilli.jpg": {
+    "file": "crops/chilli.jpg",
+    "title": "California Red Chili Peppers.jpg",
+    "author": "Visitor7",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:California_Red_Chili_Peppers.jpg",
+    "query": "Chilli field India"
+  },
+  "section-field.jpg": {
+    "file": "section-field.jpg",
+    "title": "Mustard Growing in a Terraced Field in Ladakh, India (edit).jpg",
+    "author": "Chris Hunkeler from Carlsbad, California, USA Derivative work: UnpetitproleX",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mustard_Growing_in_a_Terraced_Field_in_Ladakh,_India_(edit).jpg",
+    "query": "Terraced fields India"
+  },
+  "crops/rice.jpg": {
+    "file": "crops/rice.jpg",
+    "title": "Ploughing paddy field with oxen, Umaria district, MP, India.jpg",
+    "author": "Yann (talk)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ploughing_paddy_field_with_oxen,_Umaria_district,_MP,_India.jpg",
+    "query": "Paddy field India"
+  },
+  "crops/ragi.jpg": {
+    "file": "crops/ragi.jpg",
+    "title": "Finger Millet Field at Peddamunagalachedu Village.jpg",
+    "author": "Kavali Chandrakanth KCK",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Finger_Millet_Field_at_Peddamunagalachedu_Village.jpg",
+    "query": "Finger millet field"
+  },
+  "crops/tomato.jpg": {
+    "file": "crops/tomato.jpg",
+    "title": "Tomatoes at a market in Maracaibo.jpg",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Tomatoes_at_a_market_in_Maracaibo.jpg",
+    "query": "Tomato field"
+  }
+}

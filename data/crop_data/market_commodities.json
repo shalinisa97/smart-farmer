@@ -1,0 +1,51 @@
+{
+  "_meta": {
+    "description": "Market commodity definitions used by (a) the clearly-labelled demonstration market dataset generator and (b) the data.gov.in live-ingestion adapter for name matching. Demo parameters (base price, seasonality, volatility) are illustrative assumptions, not real price forecasts.",
+    "demo_disclaimer": "All prices generated from these parameters are simulated demonstration data (is_demo=true) and must never be shown as live mandi prices."
+  },
+  "markets": {
+    "Bengaluru": {"district": "Bengaluru Urban", "state": "Karnataka", "lat": 13.0285, "lon": 77.5547, "size": 1.25},
+    "Mysuru": {"district": "Mysuru", "state": "Karnataka", "lat": 12.2958, "lon": 76.6394, "size": 0.85},
+    "Hubballi": {"district": "Dharwad", "state": "Karnataka", "lat": 15.3647, "lon": 75.124, "size": 0.8},
+    "Kalaburagi": {"district": "Kalaburagi", "state": "Karnataka", "lat": 17.3297, "lon": 76.8343, "size": 0.7},
+    "Pune": {"district": "Pune", "state": "Maharashtra", "lat": 18.5018, "lon": 73.875, "size": 1.2},
+    "Nashik": {"district": "Nashik", "state": "Maharashtra", "lat": 19.9975, "lon": 73.7898, "size": 1.1},
+    "Mumbai": {"district": "Thane", "state": "Maharashtra", "lat": 19.077, "lon": 72.998, "size": 1.4},
+    "Nagpur": {"district": "Nagpur", "state": "Maharashtra", "lat": 21.1458, "lon": 79.0882, "size": 0.9},
+    "Indore": {"district": "Indore", "state": "Madhya Pradesh", "lat": 22.7196, "lon": 75.8577, "size": 1.15},
+    "Bhopal": {"district": "Bhopal", "state": "Madhya Pradesh", "lat": 23.2599, "lon": 77.4126, "size": 0.9},
+    "Lucknow": {"district": "Lucknow", "state": "Uttar Pradesh", "lat": 26.8467, "lon": 80.9462, "size": 1.0},
+    "Kanpur": {"district": "Kanpur Nagar", "state": "Uttar Pradesh", "lat": 26.4499, "lon": 80.3319, "size": 0.95},
+    "Agra": {"district": "Agra", "state": "Uttar Pradesh", "lat": 27.1767, "lon": 78.0081, "size": 1.05},
+    "Ludhiana": {"district": "Ludhiana", "state": "Punjab", "lat": 30.901, "lon": 75.8573, "size": 1.1},
+    "Amritsar": {"district": "Amritsar", "state": "Punjab", "lat": 31.634, "lon": 74.8723, "size": 0.85},
+    "Karnal": {"district": "Karnal", "state": "Haryana", "lat": 29.6857, "lon": 76.9905, "size": 1.0},
+    "Jaipur": {"district": "Jaipur", "state": "Rajasthan", "lat": 26.9124, "lon": 75.7873, "size": 1.15},
+    "Jodhpur": {"district": "Jodhpur", "state": "Rajasthan", "lat": 26.2389, "lon": 73.0243, "size": 0.8},
+    "Ahmedabad": {"district": "Ahmedabad", "state": "Gujarat", "lat": 23.0225, "lon": 72.5714, "size": 1.15},
+    "Rajkot": {"district": "Rajkot", "state": "Gujarat", "lat": 22.3039, "lon": 70.8022, "size": 0.9},
+    "Guntur": {"district": "Guntur", "state": "Andhra Pradesh", "lat": 16.3067, "lon": 80.4365, "size": 1.1},
+    "Vijayawada": {"district": "Krishna", "state": "Andhra Pradesh", "lat": 16.5062, "lon": 80.648, "size": 0.95},
+    "Hyderabad": {"district": "Hyderabad", "state": "Telangana", "lat": 17.385, "lon": 78.4867, "size": 1.3},
+    "Chennai": {"district": "Chennai", "state": "Tamil Nadu", "lat": 13.0827, "lon": 80.2707, "size": 1.25},
+    "Coimbatore": {"district": "Coimbatore", "state": "Tamil Nadu", "lat": 11.0168, "lon": 76.9558, "size": 0.85},
+    "Kolkata": {"district": "Kolkata", "state": "West Bengal", "lat": 22.5726, "lon": 88.3639, "size": 1.3},
+    "Patna": {"district": "Patna", "state": "Bihar", "lat": 25.5941, "lon": 85.1376, "size": 1.0}
+  },
+  "commodities": [
+    {"name": "Paddy", "crop_slug": "rice", "base_price": 2320, "varieties": [{"name": "Common", "factor": 1.0}, {"name": "Grade A", "factor": 1.06}], "markets": ["Bengaluru", "Mysuru", "Hyderabad", "Vijayawada", "Ludhiana", "Karnal", "Lucknow", "Kolkata"], "harvest_month": 10, "seasonal_depth": 0.055, "annual_trend": 0.035, "volatility": 0.0045, "floor": 0.8, "cap": 1.32, "spread": 0.045, "arrival_base": 9000, "arrival_boost": 0.55, "festival_bumps": {"10": 1.02, "11": 1.02}, "source_names": ["Paddy"]},
+    {"name": "Wheat", "crop_slug": "wheat", "base_price": 2620, "varieties": [{"name": "Mill Wheat", "factor": 1.0}, {"name": "Sharbati", "factor": 1.16}], "markets": ["Indore", "Bhopal", "Lucknow", "Kanpur", "Agra", "Ludhiana", "Karnal", "Jaipur"], "harvest_month": 3, "seasonal_depth": 0.06, "annual_trend": 0.032, "volatility": 0.004, "floor": 0.82, "cap": 1.3, "spread": 0.04, "arrival_base": 8000, "arrival_boost": 0.5, "festival_bumps": {"10": 1.02, "11": 1.03}, "source_names": ["Wheat"]},
+    {"name": "Maize", "crop_slug": "maize", "base_price": 2180, "varieties": [{"name": "Yellow", "factor": 1.0}], "markets": ["Hubballi", "Hyderabad", "Ludhiana", "Indore", "Bhopal", "Patna"], "harvest_month": 10, "seasonal_depth": 0.07, "annual_trend": 0.03, "volatility": 0.006, "floor": 0.78, "cap": 1.35, "spread": 0.05, "arrival_base": 6000, "arrival_boost": 0.55, "festival_bumps": {}, "source_names": ["Maize"]},
+    {"name": "Ragi", "crop_slug": "ragi", "base_price": 3350, "varieties": [{"name": "Hybrid", "factor": 1.0}, {"name": "Local", "factor": 1.08}], "markets": ["Bengaluru", "Mysuru", "Chennai"], "harvest_month": 11, "seasonal_depth": 0.06, "annual_trend": 0.04, "volatility": 0.006, "floor": 0.78, "cap": 1.35, "spread": 0.05, "arrival_base": 1800, "arrival_boost": 0.5, "festival_bumps": {}, "source_names": ["Ragi"]},
+    {"name": "Bengal Gram", "crop_slug": "chickpea", "base_price": 5650, "varieties": [{"name": "Desi", "factor": 1.0}, {"name": "Kabuli", "factor": 1.22}], "markets": ["Bengaluru", "Mysuru", "Hubballi", "Kalaburagi", "Indore", "Bhopal", "Pune", "Jaipur"], "harvest_month": 3, "seasonal_depth": 0.07, "annual_trend": 0.035, "volatility": 0.007, "floor": 0.76, "cap": 1.4, "spread": 0.05, "arrival_base": 3200, "arrival_boost": 0.6, "festival_bumps": {"10": 1.03, "11": 1.04}, "source_names": ["Bengal Gram(Gram)(Whole)", "Bengal Gram(Gram)"]},
+    {"name": "Green Gram", "crop_slug": "green_gram", "base_price": 7600, "varieties": [{"name": "Whole", "factor": 1.0}], "markets": ["Bengaluru", "Mysuru", "Hubballi", "Kalaburagi", "Indore", "Pune", "Jaipur"], "harvest_month": 9, "seasonal_depth": 0.075, "annual_trend": 0.03, "volatility": 0.008, "floor": 0.74, "cap": 1.42, "spread": 0.055, "arrival_base": 1600, "arrival_boost": 0.6, "festival_bumps": {"10": 1.03, "11": 1.03}, "source_names": ["Green Gram (Moong)(Whole)", "Green Gram (Moong)"]},
+    {"name": "Groundnut", "crop_slug": "groundnut", "base_price": 6100, "varieties": [{"name": "Pod", "factor": 1.0}], "markets": ["Mysuru", "Hubballi", "Rajkot", "Ahmedabad", "Hyderabad", "Chennai"], "harvest_month": 10, "seasonal_depth": 0.08, "annual_trend": 0.035, "volatility": 0.008, "floor": 0.74, "cap": 1.4, "spread": 0.055, "arrival_base": 2800, "arrival_boost": 0.6, "festival_bumps": {"10": 1.03, "11": 1.03}, "source_names": ["Groundnut"]},
+    {"name": "Soybean", "crop_slug": "soybean", "base_price": 4620, "varieties": [{"name": "Yellow", "factor": 1.0}], "markets": ["Indore", "Bhopal", "Nagpur", "Pune"], "harvest_month": 10, "seasonal_depth": 0.07, "annual_trend": 0.03, "volatility": 0.007, "floor": 0.76, "cap": 1.36, "spread": 0.05, "arrival_base": 5500, "arrival_boost": 0.65, "festival_bumps": {}, "source_names": ["Soyabean", "Soybean"]},
+    {"name": "Mustard", "crop_slug": "mustard", "base_price": 5480, "varieties": [{"name": "Seed", "factor": 1.0}], "markets": ["Jaipur", "Jodhpur", "Agra", "Kanpur", "Karnal"], "harvest_month": 3, "seasonal_depth": 0.07, "annual_trend": 0.03, "volatility": 0.006, "floor": 0.77, "cap": 1.36, "spread": 0.05, "arrival_base": 4500, "arrival_boost": 0.6, "festival_bumps": {"10": 1.03, "11": 1.03}, "source_names": ["Mustard"]},
+    {"name": "Cotton", "crop_slug": "cotton", "base_price": 7250, "varieties": [{"name": "Medium Staple", "factor": 1.0}, {"name": "Long Staple", "factor": 1.09}], "markets": ["Ahmedabad", "Rajkot", "Nagpur", "Guntur", "Hyderabad"], "harvest_month": 11, "seasonal_depth": 0.05, "annual_trend": 0.025, "volatility": 0.006, "floor": 0.8, "cap": 1.3, "spread": 0.04, "arrival_base": 7000, "arrival_boost": 0.55, "festival_bumps": {}, "source_names": ["Cotton"]},
+    {"name": "Tomato", "crop_slug": "tomato", "base_price": 1450, "varieties": [{"name": "Hybrid", "factor": 1.0}, {"name": "Local", "factor": 0.9}], "markets": ["Bengaluru", "Mysuru", "Hubballi", "Pune", "Mumbai", "Indore", "Lucknow", "Hyderabad", "Chennai", "Kolkata"], "harvest_month": 8, "seasonal_depth": 0.2, "annual_trend": 0.03, "volatility": 0.032, "floor": 0.35, "cap": 2.4, "spread": 0.11, "arrival_base": 1500, "arrival_boost": 0.5, "festival_bumps": {"10": 1.05, "11": 1.06}, "spike_prob": 0.03, "source_names": ["Tomato"]},
+    {"name": "Onion", "crop_slug": "onion", "base_price": 2350, "varieties": [{"name": "Red", "factor": 1.0}], "markets": ["Bengaluru", "Mysuru", "Pune", "Nashik", "Mumbai", "Indore", "Jaipur", "Hyderabad", "Kolkata"], "harvest_month": 4, "seasonal_depth": 0.2, "annual_trend": 0.03, "volatility": 0.022, "floor": 0.38, "cap": 2.2, "spread": 0.09, "arrival_base": 4200, "arrival_boost": 0.65, "festival_bumps": {"10": 1.05, "11": 1.06}, "spike_prob": 0.025, "source_names": ["Onion"]},
+    {"name": "Potato", "crop_slug": "potato", "base_price": 1720, "varieties": [{"name": "Local", "factor": 1.0}, {"name": "Jyoti", "factor": 1.05}], "markets": ["Agra", "Kanpur", "Lucknow", "Indore", "Ludhiana", "Karnal", "Kolkata", "Patna"], "harvest_month": 2, "seasonal_depth": 0.16, "annual_trend": 0.03, "volatility": 0.014, "floor": 0.45, "cap": 1.9, "spread": 0.07, "arrival_base": 5000, "arrival_boost": 0.6, "festival_bumps": {"10": 1.03, "11": 1.03}, "spike_prob": 0.02, "source_names": ["Potato"]},
+    {"name": "Chilli", "crop_slug": "chilli", "base_price": 11200, "varieties": [{"name": "Teja", "factor": 1.0}], "markets": ["Guntur", "Hyderabad", "Vijayawada", "Bengaluru", "Hubballi", "Chennai"], "harvest_month": 2, "seasonal_depth": 0.1, "annual_trend": 0.04, "volatility": 0.014, "floor": 0.6, "cap": 1.6, "spread": 0.06, "arrival_base": 2400, "arrival_boost": 0.55, "festival_bumps": {"10": 1.03, "11": 1.03}, "spike_prob": 0.015, "source_names": ["Dry Chillies", "Chillies"]}
+  ]
+}

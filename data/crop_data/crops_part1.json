@@ -1,0 +1,469 @@
+[
+  {
+    "slug": "rice",
+    "name": "Rice (Paddy)",
+    "local_names": ["Dhan", "Chawal", "Bhatta", "Arisi"],
+    "category": "Cereal",
+    "commodity": "Paddy",
+    "default_variety": "Common",
+    "image": "/images/crops/rice.jpg",
+    "description": "The staple grain of most Indian households. Rice thrives in warm, humid weather with assured water and soils that can hold standing water.",
+    "soil_types": ["clay", "clay_loam", "loamy"],
+    "ph_min": 5.5, "ph_max": 7.0,
+    "temp_min_c": 20, "temp_max_c": 35,
+    "rainfall_min_mm": 900, "rainfall_max_mm": 1500,
+    "water_requirement": "high",
+    "irrigation_critical": ["Transplanting", "Tillering", "Panicle initiation", "Flowering", "Grain filling"],
+    "duration_min_days": 110, "duration_max_days": 145,
+    "seasons": ["kharif", "rabi"],
+    "sowing_window": "June–July (kharif); November–December (rabi, irrigated)",
+    "harvest_window": "October–November (kharif); April–May (rabi)",
+    "input_cost_min": 18000, "input_cost_max": 28000,
+    "yield_min": 18, "yield_max": 26,
+    "yield_note": "Irrigated paddy in quintals per acre. Rainfed yields are much lower and depend on monsoon spread.",
+    "risks": ["Needs large amounts of water; a single dry spell at flowering can cut yield sharply", "Stem borer, brown planthopper and blast can cause heavy losses if scouting is delayed", "Waterlogging and poor drainage increase root and grain problems"],
+    "states": ["West Bengal", "Uttar Pradesh", "Punjab", "Odisha", "Andhra Pradesh", "Telangana", "Bihar", "Chhattisgarh", "Tamil Nadu", "Karnataka", "Assam", "Haryana", "Madhya Pradesh", "Maharashtra"],
+    "npk_note": "Typical irrigated guidance (per acre): N 40–50 kg, P2O5 20–25 kg, K2O 15–20 kg. Apply all P and K and one-third N at planting; split the rest of N at tillering and panicle initiation. Adjust after a soil test.",
+    "seed_rate": "Transplanted: 8–10 kg nursery seed per acre (for 1/10 acre nursery). Direct-seeded: 20–25 kg per acre.",
+    "spacing": "Transplanted: 20 × 15 cm (about 25–30 hills per sq m). Direct-seeded: 20 cm row spacing.",
+    "varieties": ["IR-64 (short duration, wide adaptation)", "MTU-7029 / Samba Mahsuri (fine grain, bacterial blight tolerant)", "Pusa Basmati-1 / 1509 (basmati belts, longer duration)", "NLR-34449 / MTU-1010 (rabi, short duration)", "HMT / Jaya (traditional irrigated types)"],
+    "stages": [
+      {"name": "Land preparation & nursery", "start_day": -14, "end_day": -1, "tasks": [
+        {"title": "Prepare nursery bed or plan direct seeding", "category": "sowing", "offset_days": -12, "description": "For transplanting, raise a nursery on about one-tenth of the area. For direct seeding, level the main field well."},
+        {"title": "Plough, puddle and level the main field", "category": "land_preparation", "offset_days": -5, "description": "Two ploughings followed by puddling and levelling help the field hold water evenly."}
+      ]},
+      {"name": "Sowing & germination", "start_day": 0, "end_day": 10, "tasks": [
+        {"title": "Sow pre-treated seed or sow the nursery", "category": "sowing", "offset_days": 0, "description": "Sow nursery 20–25 days before the planned transplanting date. Use certified seed treated as per label."},
+        {"title": "Keep shallow water and watch for rats", "category": "irrigation", "offset_days": 5, "description": "Moist soil to 2 cm water is enough at this stage. Check bunds for rat burrows."}
+      ]},
+      {"name": "Transplanting & early establishment", "start_day": 11, "end_day": 30, "tasks": [
+        {"title": "Transplant 15–21 day old seedlings (transplanted method)", "category": "sowing", "offset_days": 18, "description": "Plant 2–3 seedlings per hill at 20 × 15 cm. Skip this task if you direct-seeded."},
+        {"title": "Apply first nitrogen top-dress after establishment", "category": "nutrient", "offset_days": 26, "description": "Apply one-third of the nitrogen dose in moist soil; do not apply on standing water."}
+      ]},
+      {"name": "Tillering", "start_day": 31, "end_day": 55, "tasks": [
+        {"title": "Weed the field and maintain 2–5 cm water", "category": "weed", "offset_days": 38, "description": "Remove weeds early — they compete hardest in the first 40 days. Keep shallow standing water."},
+        {"title": "Top-dress nitrogen at tillering and scout for stem borer", "category": "nutrient", "offset_days": 45, "description": "Apply the second nitrogen split. Look for dead hearts (dried central shoots) at field edges."}
+      ]},
+      {"name": "Panicle initiation & flowering", "start_day": 56, "end_day": 90, "tasks": [
+        {"title": "Keep 5 cm standing water at panicle initiation and flowering", "category": "irrigation", "offset_days": 65, "description": "This is the most water-sensitive phase. Do not let the field dry and crack."},
+        {"title": "Scout for brown planthopper, leaf folder and blast", "category": "pest", "offset_days": 72, "description": "Inspect the base of hills for hoppers and leaves for fold or blast lesions. Record findings in Crop Health."}
+      ]},
+      {"name": "Grain filling & maturity", "start_day": 91, "end_day": 122, "tasks": [
+        {"title": "Drain the field 7–10 days before expected harvest", "category": "irrigation", "offset_days": 110, "description": "Draining helps uniform ripening and easier harvesting. Adjust to your variety's maturity."},
+        {"title": "Check grain hardness for harvest readiness", "category": "harvest", "offset_days": 118, "description": "Grain should feel firm and turn straw-coloured in about 80% of the panicles."}
+      ]},
+      {"name": "Harvest, drying & marketing", "start_day": 123, "end_day": 140, "tasks": [
+        {"title": "Harvest and thresh without damaging grain", "category": "harvest", "offset_days": 124, "description": "Harvest in dry weather; avoid harvesting fully over-dried grain to reduce broken rice."},
+        {"title": "Dry paddy to 12–14% moisture and store safely", "category": "post_harvest", "offset_days": 129, "description": "Sun-dry on a clean floor or tarpaulin, not on bare soil. Store in dry, ventilated bags."},
+        {"title": "Compare mandi prices and plan your sale", "category": "market", "offset_days": 132, "description": "Use Market Price Intelligence to compare modal prices and net realization after transport."}
+      ]}
+    ],
+    "guide": {
+      "introduction": "Rice (paddy) is the staple grain for most of India. It yields best in warm, humid conditions with assured water and heavy-textured soils that hold standing water. It can be grown by transplanting seedlings or by direct seeding.",
+      "suitable_varieties": "For irrigated kharif, common choices are IR-64, MTU-7029 (Samba Mahsuri), HMT and Jaya; basmati types such as Pusa Basmati-1 or 1509 suit specific belts. For rabi, short-duration types like MTU-1010 or NLR-34449 work well. Always pick a variety notified or recommended for your district by the state agriculture department or KVK.",
+      "soil_preparation": "Rice does best on clay, clay loam or loamy soils with good water-holding capacity and a pH of 5.5–7.0. Add well-rotted farmyard manure (about 4–5 cartloads per acre) and incorporate it during the first ploughing.",
+      "land_preparation": "Plough the field twice, then puddle (churn wet soil) and level it. Good levelling is one of the cheapest ways to save irrigation water and get even crop stand. Repair bunds before the monsoon arrives.",
+      "seed_selection": "Use certified seed from a licensed dealer or your state seed corporation. Check the packing date, germination percentage and lot number. Avoid seed from a previous crop with visible discolouration or insect damage.",
+      "seed_treatment": "Treat seed with a recommended bio-fungicide or fungicide as per the product label, or soak in clean water for 12–24 hours before sowing the nursery. Treating seed is cheap insurance against seed-borne diseases.",
+      "sowing_method": "For transplanting, sow a raised nursery and transplant 15–21 day old seedlings at 2–3 per hill. For direct seeding, sow pre-germinated seed in shallow water or moist soil in rows. Transplanting usually gives better weed control and stand.",
+      "spacing": "Transplanted rice: 20 cm between rows and 15 cm between hills. Direct-seeded rice: 20 cm rows. Avoid very dense planting — it increases disease and lodging.",
+      "irrigation_schedule": "Keep the field moist to 2 cm water after transplanting, then 2–5 cm standing water through tillering. Maintain about 5 cm at panicle initiation and flowering, the most critical stages. Stop irrigation 7–10 days before harvest.",
+      "nutrient_management": "Apply farmyard manure plus a soil-test-based NPK dose. A typical irrigated dose per acre is N 40–50 kg, P2O5 20–25 kg and K2O 15–20 kg. Add zinc sulphate in zinc-deficient soils (confirm with a soil test or leaf symptoms).",
+      "fertilizer_guidance": "Apply all phosphorus and potassium and one-third of nitrogen at final puddling or transplanting. Top-dress the remaining nitrogen in two equal splits at tillering and panicle initiation. Apply in moist soil, never on standing water, and keep granules off leaves.",
+      "weed_management": "Weeds cause the biggest yield loss in the first 40 days. Prepare a clean field, keep standing water, and hand-weed or use a recommended pre-emergence herbicide strictly per label. Do a second weeding at 25–30 days after transplanting if needed.",
+      "pest_management": "Scout weekly for stem borer (dead hearts, white earheads), brown planthopper (hoppers at the base of hills), leaf folder and gall midge. Conserve spiders, damselflies and frogs. Use pheromone traps or light traps for monitoring. If chemical control is needed, choose a recommended product and follow the label dose and waiting period — never guess doses.",
+      "disease_prevention": "The main diseases are blast, bacterial leaf blight, sheath blight and brown spot. Use resistant varieties, balanced nitrogen (excess nitrogen invites blast and blight), clean seed and avoid draining water from an infected field into healthy fields. Remove stubble after harvest.",
+      "growth_stages": "Nursery (0–20 days) → transplanting and establishment (about 21–30 days after sowing) → tillering (30–55 days) → panicle initiation and flowering (55–90 days) → grain filling and maturity (90–120 days). Harvest typically falls 110–145 days after sowing depending on variety and season.",
+      "harvesting_methods": "Harvest when 80% of panicles turn straw-coloured and grains are hard. Harvest in dry weather, cut close to the ground, and thresh the same day or the next to avoid grain shattering and overheating in the heap.",
+      "post_harvest_handling": "Clean the threshed paddy and sun-dry it to 12–14% moisture before storage or sale. Dry on tarpaulin or a clean concrete floor, never on bare earth. Remove straw and weed seeds to get a better price.",
+      "storage": "Store dry paddy in clean, dry jute or woven bags in a ventilated room on wooden pallets. Keep bags away from walls, and check for rodents, damp and insects every two weeks. Use hermetic bags if storing for more than three months.",
+      "selling_guidance": "Check modal prices for paddy at nearby mandis, compare the net price after transport and market fees, and check arrivals before deciding the sale date. Grade and moisture matter — well-dried, clean grain fetches a better price. Use the Profit Calculator and Selling Decision Assistant before committing."
+    }
+  },
+  {
+    "slug": "wheat",
+    "name": "Wheat",
+    "local_names": ["Gehun", "Godi", "Gahu"],
+    "category": "Cereal",
+    "commodity": "Wheat",
+    "default_variety": "Mill Wheat",
+    "image": "/images/crops/wheat.jpg",
+    "description": "India's main rabi cereal, grown on irrigated and moisture-conserving land during the cool winter months.",
+    "soil_types": ["loamy", "clay_loam", "sandy_loam"],
+    "ph_min": 6.0, "ph_max": 7.5,
+    "temp_min_c": 10, "temp_max_c": 25,
+    "rainfall_min_mm": 300, "rainfall_max_mm": 600,
+    "water_requirement": "medium",
+    "irrigation_critical": ["Crown root initiation (20–25 DAS)", "Tillering", "Flowering", "Milk and dough stage"],
+    "duration_min_days": 110, "duration_max_days": 140,
+    "seasons": ["rabi"],
+    "sowing_window": "Late October–November (delay after mid-December reduces yield)",
+    "harvest_window": "March–April",
+    "input_cost_min": 12000, "input_cost_max": 20000,
+    "yield_min": 14, "yield_max": 20,
+    "yield_note": "Irrigated wheat in quintals per acre. Rainfed or late-sown crops yield less.",
+    "risks": ["Late sowing exposes grain filling to rising March heat", "Yellow rust and aphid outbreaks in cool, humid weather", "Termite damage in sandy soils with dry spells"],
+    "states": ["Punjab", "Haryana", "Uttar Pradesh", "Madhya Pradesh", "Rajasthan", "Bihar", "Gujarat", "Uttarakhand", "Himachal Pradesh", "West Bengal", "Jharkhand", "Maharashtra"],
+    "npk_note": "Typical irrigated guidance (per acre): N 48–52 kg, P2O5 20–24 kg, K2O 12–16 kg. Apply full P and K and half N at sowing; top-dress the rest N with the first irrigation. Confirm with a soil test.",
+    "seed_rate": "40–45 kg per acre for timely sown varieties; 45–50 kg for late sowing.",
+    "spacing": "Seed drill rows 20–22.5 cm apart, seed depth about 5 cm.",
+    "varieties": ["HD-3226 (timely sown, widely adapted)", "PBW-343 (Punjab, Haryana, plains)", "HD-2967 (rust-resistant, high yielding)", "WH-1105 / DBW-187 (late-sown options)", "GW-366 / Lok-1 (central India)"],
+    "stages": [
+      {"name": "Land preparation & sowing window", "start_day": -12, "end_day": -1, "tasks": [
+        {"title": "Plough, harrow and level the field", "category": "land_preparation", "offset_days": -8, "description": "A well-levelled field saves irrigation water and gives even germination."},
+        {"title": "Treat seed and arrange certified seed", "category": "sowing", "offset_days": -3, "description": "Use certfied seed treated against loose smut and termites as per label."}
+      ]},
+      {"name": "Sowing & germination", "start_day": 0, "end_day": 10, "tasks": [
+        {"title": "Sow wheat with a seed drill at 5 cm depth", "category": "sowing", "offset_days": 0, "description": "Sow in the first half of November in most plains areas. Keep row spacing 20–22.5 cm."},
+        {"title": "Apply light irrigation for uniform germination", "category": "irrigation", "offset_days": 3, "description": "If the field is dry after sowing, give a light irrigation for even emergence."}
+      ]},
+      {"name": "Crown root initiation & tillering", "start_day": 11, "end_day": 35, "tasks": [
+        {"title": "Irrigate at crown root initiation (20–25 DAS) — most critical irrigation", "category": "irrigation", "offset_days": 22, "description": "Missing this irrigation can cut yield by 20–30%. Apply the first nitrogen top-dress before irrigation."},
+        {"title": "Apply first nitrogen top-dress and hoe weeds", "category": "nutrient", "offset_days": 27, "description": "Broadcast remaining nitrogen in moist soil, then remove weeds at 30–35 days."},
+        {"title": "Scout for aphids and termites", "category": "pest", "offset_days": 32, "description": "Check under leaves and at plant bases; record findings in Crop Health."}
+      ]},
+      {"name": "Tillering & jointing", "start_day": 36, "end_day": 65, "tasks": [
+        {"title": "Irrigate at tillering and top-dress the second nitrogen split", "category": "nutrient", "offset_days": 45, "description": "Apply the remaining nitrogen with this irrigation if not applied earlier."},
+        {"title": "Remove weeds and monitor for yellow rust", "category": "disease", "offset_days": 56, "description": "Look for yellow powdery stripes on leaves. Note the location and severity."}
+      ]},
+      {"name": "Flowering & grain filling", "start_day": 66, "end_day": 100, "tasks": [
+        {"title": "Irrigate at flowering and milk stage", "category": "irrigation", "offset_days": 76, "description": "Do not let the crop wilt during flowering; avoid late evening irrigation on foggy days."},
+        {"title": "Scout for yellow rust and aphid colonies", "category": "disease", "offset_days": 82, "description": "Weekly leaf checks help catch rust early. Report severe rust to your KVK."},
+        {"title": "Irrigate at grain filling (dough stage)", "category": "irrigation", "offset_days": 95, "description": "A light irrigation at grain filling improves grain weight."}
+      ]},
+      {"name": "Maturity, harvest & sale", "start_day": 101, "end_day": 130, "tasks": [
+        {"title": "Stop irrigation and check grain hardness", "category": "irrigation", "offset_days": 108, "description": "When grains are hard and straw turns golden, stop irrigation."},
+        {"title": "Harvest and thresh in dry weather", "category": "harvest", "offset_days": 116, "description": "Harvest when grain moisture is around 12–14%. Adjust to your variety's maturity."},
+        {"title": "Clean, store and check mandi rates", "category": "market", "offset_days": 121, "description": "Clean grain sells better. Compare nearby mandis before selling."}
+      ]}
+    ],
+    "guide": {
+      "introduction": "Wheat is India's main rabi cereal, grown during the cool winter months on irrigated and moisture-conserving land. Timely sowing and irrigation at crown root initiation have the biggest effect on yield.",
+      "suitable_varieties": "Timely-sown plains: HD-3226, PBW-343, HD-2967 and similar varieties recommended for your zone. Late sowing: short-duration options like WH-1105, DBW-187 or Lok-1. Central India has its own varieties such as GW-366. Check the state agriculture department's latest variety list before buying seed.",
+      "soil_preparation": "Wheat grows best on loamy, clay loam and sandy loam soils with pH 6.0–7.5. Add farmyard manure and incorporate it with the first ploughing. Avoid waterlogged low spots.",
+      "land_preparation": "One deep ploughing followed by two harrowings and levelling is enough for most fields. A well-levelled field uses less water and germinates evenly. If the previous crop was paddy, allow the field to come to workable moisture first.",
+      "seed_selection": "Buy certified, treated seed with a recent test date. Avoid grain saved from an infected crop unless it is treated and tested. Use 40–45 kg seed per acre for timely sowing and slightly more for late sowing.",
+      "seed_treatment": "Treat seed with a recommended fungicide against loose smut and a bio-agent or insecticide against termites where these are a known problem. Follow the label rate and use treated seed only for sowing, never for food or feed.",
+      "sowing_method": "Sow with a seed drill or seed-cum-fertiliser drill at about 5 cm depth and 20–22.5 cm row spacing. Sow by the first half of November for best yields; sowing after mid-December reduces yield sharply in warm plains.",
+      "spacing": "Rows 20–22.5 cm apart, about 5 cm deep. A plant population of roughly 80–100 plants per sq m is a good target.",
+      "irrigation_schedule": "Irrigate at crown root initiation (20–25 DAS), tillering, jointing, flowering and milk/dough stages — usually 4–6 irrigations depending on soil and rainfall. The crown root initiation irrigation is the most critical. Stop irrigation about a week before harvest.",
+      "nutrient_management": "Apply a soil-test-based dose. A common irrigated dose per acre supplies roughly N 48–52 kg, P2O5 20–24 kg and K2O 12–16 kg. Add zinc and sulphur where the soil test shows deficiency.",
+      "fertilizer_guidance": "Place full phosphorus and potassium and half the nitrogen at sowing with the seed drill. Top-dress the remaining nitrogen in the first irrigation at crown root initiation (or split between the first and second irrigation). Avoid urea on wet leaves.",
+      "weed_management": "Weeds such as wild oat, bathua and Phalaris compete strongly in the first 30–35 days. Hand-hoe or use a recommended herbicide strictly per label. Rotate herbicides across seasons to avoid resistance.",
+      "pest_management": "Watch for aphids, termites, brown wheat mite and shoot fly. Treat seed against termites, conserve ladybird beetles and wasps, and inspect weekly. Use chemicals only when pest numbers cross locally recommended levels and always follow label instructions.",
+      "disease_prevention": "Yellow rust, brown rust, loose smut, Karnal bunt and powdery mildew are the main diseases. Grow resistant varieties, use treated seed, avoid late nitrogen and excessive irrigation, and remove infected plant debris. Report unusual rust outbreaks to your KVK.",
+      "growth_stages": "Germination (0–10 days) → crown root initiation and tillering (20–45 days) → jointing (45–65 days) → flowering (65–85 days) → milk and dough (85–110 days) → maturity and harvest (110–140 days).",
+      "harvesting_methods": "Harvest when grains are hard, straw is golden and grain moisture is near 12–14%. Combine harvesters or manual harvesting both work; avoid harvesting during rain or heavy dew to keep grain bright.",
+      "post_harvest_handling": "Clean and dry the grain on a clean floor or tarpaulin. Remove shrivelled grains, straw and dust. Store only when moisture is below 12% so the grain does not heat or develop mould.",
+      "storage": "Use cleaned, dry bags on wooden pallets in a dry, ventilated store. Keep away from walls, check for rodents and moths every two weeks, and use hermetic storage for long holding. Treat storage space before filling bags.",
+      "selling_guidance": "Compare modal prices at nearby mandis and check net realization after transport. Sharbati and high-protein lots may fetch a premium in some markets. Watch arrivals and price trends, and consider staggering sales if you have safe storage."
+    }
+  },
+  {
+    "slug": "maize",
+    "name": "Maize (Corn)",
+    "local_names": ["Makka", "Makkai", "Bhutta", "Makka Cholam"],
+    "category": "Cereal",
+    "commodity": "Maize",
+    "default_variety": "Yellow",
+    "image": "/images/crops/maize.jpg",
+    "description": "A versatile cereal used for food, poultry feed and industry. It responds well to good nutrition and timely irrigation.",
+    "soil_types": ["loamy", "sandy_loam", "clay_loam"],
+    "ph_min": 5.8, "ph_max": 7.2,
+    "temp_min_c": 18, "temp_max_c": 32,
+    "rainfall_min_mm": 500, "rainfall_max_mm": 800,
+    "water_requirement": "medium",
+    "irrigation_critical": ["Knee-high stage", "Tasselling", "Silking", "Grain filling"],
+    "duration_min_days": 90, "duration_max_days": 125,
+    "seasons": ["kharif", "rabi", "zaid"],
+    "sowing_window": "June–July (kharif); October–November (rabi); January–February (zaid)",
+    "harvest_window": "September–October (kharif); March–April (rabi); May–June (zaid)",
+    "input_cost_min": 13000, "input_cost_max": 22000,
+    "yield_min": 20, "yield_max": 30,
+    "yield_note": "Irrigated hybrid maize in quintals per acre. Rainfed crops typically yield 10–16 q/acre.",
+    "risks": ["Fall armyworm can defoliate young crops within days", "Lodging from strong winds or excess nitrogen", "Moisture stress at tasselling and silking causes poor grain set"],
+    "states": ["Karnataka", "Madhya Pradesh", "Bihar", "Maharashtra", "Telangana", "Andhra Pradesh", "Rajasthan", "Uttar Pradesh", "Tamil Nadu", "Gujarat", "Himachal Pradesh", "Jharkhand"],
+    "npk_note": "Typical hybrid guidance (per acre): N 48–56 kg, P2O5 24 kg, K2O 16–20 kg. Apply full P and K and one-third N at sowing; split remaining N at knee-high and pre-tasselling. Zinc matters on high-pH soils.",
+    "seed_rate": "8–10 kg hybrid seed per acre (about 22,000–26,000 plants per acre).",
+    "spacing": "Ridge or flat sowing: 60–75 cm between rows, 20–25 cm between plants.",
+    "varieties": ["Single-cross hybrids recommended for your zone (e.g., HM, HQPM, NK, DKC series)", "Quality protein maize (QPM) hybrids for nutrition", "Sweet corn and baby corn hybrids for nearby urban markets", "Local composite types for low-input rainfed areas"],
+    "stages": [
+      {"name": "Land preparation & seed", "start_day": -10, "end_day": -1, "tasks": [
+        {"title": "Plough, harrow and form ridges if drainage is poor", "category": "land_preparation", "offset_days": -6, "description": "Maize is sensitive to waterlogging — make sure excess water can drain away."},
+        {"title": "Buy certified hybrid seed and treat it", "category": "sowing", "offset_days": -2, "description": "Treat seed as per label against seed and soil pests."}
+      ]},
+      {"name": "Sowing & germination", "start_day": 0, "end_day": 10, "tasks": [
+        {"title": "Sow hybrid seed at 4–5 cm depth in rows", "category": "sowing", "offset_days": 0, "description": "Keep 60–75 cm between rows and 20–25 cm between plants. Irrigate if soil is dry."},
+        {"title": "Check gaps and thin excess plants", "category": "general", "offset_days": 7, "description": "Target one healthy plant per hill; replant gaps within a week of emergence."}
+      ]},
+      {"name": "Vegetative growth (knee-high)", "start_day": 11, "end_day": 35, "tasks": [
+        {"title": "First weeding and nitrogen top-dress at knee-high", "category": "nutrient", "offset_days": 22, "description": "Apply one-third nitrogen and earth up slightly. Remove weeds early."},
+        {"title": "Scout for fall armyworm in whorls", "category": "pest", "offset_days": 28, "description": "Open whorls of 20 plants in 5 spots and look for ragged holes and moist sawdust-like frass."}
+      ]},
+      {"name": "Tasselling & silking", "start_day": 36, "end_day": 70, "tasks": [
+        {"title": "Irrigate at tasselling and silking — most critical stage", "category": "irrigation", "offset_days": 48, "description": "Moisture stress now leads to poor pollination and small cobs."},
+        {"title": "Top-dress remaining nitrogen before tasselling", "category": "nutrient", "offset_days": 42, "description": "Apply the last nitrogen split in moist soil, then earth up."},
+        {"title": "Inspect cobs and whorls for stem borer and armyworm", "category": "pest", "offset_days": 56, "description": "Record damage percentage in Crop Health and follow IPM advice."}
+      ]},
+      {"name": "Grain filling & maturity", "start_day": 71, "end_day": 100, "tasks": [
+        {"title": "Irrigate at grain filling", "category": "irrigation", "offset_days": 78, "description": "Keep soil moist until the dough stage; avoid waterlogging."},
+        {"title": "Check milk line and black layer for maturity", "category": "harvest", "offset_days": 95, "description": "Grain is mature when the black layer forms at the cob tip and husk dries."}
+      ]},
+      {"name": "Harvest, drying & sale", "start_day": 101, "end_day": 125, "tasks": [
+        {"title": "Shell the cobs after drying to safe moisture", "category": "harvest", "offset_days": 102, "description": "De-husk, dry cobs in sun and shell when grain moisture is about 14–15%. Adjust to your hybrid's duration."},
+        {"title": "Dry grain to 12–13%, clean and store", "category": "post_harvest", "offset_days": 108, "description": "Maize heats and moulds quickly if stored damp. Use clean bags and a dry room."},
+        {"title": "Check mandi prices before selling", "category": "market", "offset_days": 112, "description": "Poultry-feed buyers often pay a premium for clean, dry yellow maize."}
+      ]}
+    ],
+    "guide": {
+      "introduction": "Maize (corn) is a versatile cereal used for food, poultry feed and industry. Hybrids respond strongly to good nutrition, timely irrigation and early pest control, and can be grown in kharif, rabi and zaid seasons where water is available.",
+      "suitable_varieties": "Choose a single-cross hybrid recommended for your zone by the state agriculture department or KVK — popular series include HM, HQPM (quality protein), NK and DKC hybrids. Sweet corn and baby corn hybrids suit peri-urban markets. Use local composites only in low-input rainfed conditions.",
+      "soil_preparation": "Maize grows best on loamy, sandy loam and clay loam soils with pH 5.8–7.2. It is sensitive to waterlogging, so ensure drainage. Incorporate farmyard manure before sowing.",
+      "land_preparation": "Plough once, harrow twice and level. On heavy or low-lying soils, form ridges and furrows so rainwater drains away. In rainfed areas, conserve moisture with broad-bed furrows.",
+      "seed_selection": "Use fresh, certified hybrid seed suited to the season — kharif hybrids differ from rabi hybrids. Check the germination percentage on the packet and buy from a licensed dealer.",
+      "seed_treatment": "Treat seed with a recommended bio-fertiliser or fungicide and, where soil pests are a problem, an insecticide as per label. Treated seed must never be used as food or feed.",
+      "sowing_method": "Sow on ridges or flat beds with a seed drill or manually behind the plough at 4–5 cm depth. Maintain 60–75 cm between rows and 20–25 cm between plants. Irrigate immediately if the soil is dry.",
+      "spacing": "60–75 cm between rows and 20–25 cm between plants, giving about 22,000–26,000 plants per acre. Avoid overcrowding — it reduces cob size and increases lodging.",
+      "irrigation_schedule": "Irrigate at sowing if dry, at knee-high stage, at tasselling and silking (most critical), and at grain filling. In rabi, maize usually needs 5–7 irrigations; in kharif, supplemental irrigation is needed only during dry spells.",
+      "nutrient_management": "Typical hybrid dose per acre: N 48–56 kg, P2O5 24 kg and K2O 16–20 kg, adjusted to your soil test. On zinc-deficient soils apply zinc sulphate before sowing. Excess nitrogen causes lodging and delays maturity.",
+      "fertilizer_guidance": "Place full phosphorus and potassium and one-third of nitrogen at sowing. Top-dress one-third nitrogen at knee-high stage and the rest just before tasselling, in moist soil. Earth up after each top-dress to reduce nitrogen loss.",
+      "weed_management": "Keep the crop weed-free for the first 30–35 days. Do a manual weeding at 15–20 days and another at 30–35 days, or use a recommended pre-emergence herbicide per label. Earth up at knee-high to bury small weeds.",
+      "pest_management": "Fall armyworm, stem borers, shoot fly and aphids are the main insect pests. Scout whorls weekly for fall armyworm, use pheromone traps for stem borer, and hand-collect egg masses and larvae in small plots. If control is needed, use only recommended products at label doses; avoid spraying a pesticide mixture without expert advice.",
+      "disease_prevention": "Downy mildew, turcicum leaf blight, maydis leaf blight and stalk rot occur under humid conditions. Use resistant hybrids, treated seed, balanced fertiliser, crop rotation with pulses, and destroy infected stubble after harvest.",
+      "growth_stages": "Emergence (0–7 days) → knee-high vegetative stage (20–35 days) → tasselling and silking (40–65 days) → grain filling (65–95 days) → dent/maturity (95–125 days depending on season and hybrid).",
+      "harvesting_methods": "Harvest when husks are dry, grains are hard and a black layer appears at the base of the kernel. De-husk and dry cobs before shelling. Avoid threshing with excessive drum speed, which cracks grain.",
+      "post_harvest_handling": "Dry maize grain to 12–13% moisture before storage or sale. Clean out broken grains, cob pieces and dust. Damaged or mouldy grain loses value quickly and can be unsafe for feed.",
+      "storage": "Store in dry, ventilated rooms in clean bags on pallets. Maize is prone to weevils and moisture damage — inspect every two weeks and consider hermetic storage for long holding. Never store damp grain in a sealed heap.",
+      "selling_guidance": "Poultry feed mills, starch plants and mandis are the main buyers. Clean, dry yellow maize with low foreign matter earns the best price. Compare nearby mandis and the current modal price trend before fixing the sale."
+    }
+  },
+  {
+    "slug": "ragi",
+    "name": "Ragi (Finger Millet)",
+    "local_names": ["Ragi", "Nachni", "Kelvaragu", "Mandua", "Marwa"],
+    "category": "Cereal",
+    "commodity": "Ragi",
+    "default_variety": "Hybrid",
+    "image": "/images/crops/ragi.jpg",
+    "description": "A climate-resilient, nutrient-rich millet of Karnataka and Tamil Nadu. It tolerates dry spells and poor red soils better than most cereals.",
+    "soil_types": ["red", "sandy_loam", "loamy", "clay_loam"],
+    "ph_min": 5.0, "ph_max": 7.5,
+    "temp_min_c": 20, "temp_max_c": 32,
+    "rainfall_min_mm": 450, "rainfall_max_mm": 750,
+    "water_requirement": "low",
+    "irrigation_critical": ["Transplanting", "Flowering", "Grain filling"],
+    "duration_min_days": 95, "duration_max_days": 120,
+    "seasons": ["kharif", "rabi"],
+    "sowing_window": "June–July (kharif); August–September (rabi, irrigated)",
+    "harvest_window": "October–November (kharif); December–January (rabi)",
+    "input_cost_min": 8000, "input_cost_max": 13000,
+    "yield_min": 8, "yield_max": 12,
+    "yield_note": "Improved varieties in quintals per acre; traditional rainfed crops may yield 5–8 q/acre.",
+    "risks": ["Blast disease in humid weather with excess nitrogen", "Weeds in early slow-growing stage", "Moisture stress at flowering reduces grain set"],
+    "states": ["Karnataka", "Tamil Nadu", "Odisha", "Andhra Pradesh", "Telangana", "Uttarakhand", "Maharashtra", "Jharkhand", "Chhattisgarh"],
+    "npk_note": "Typical guidance (per acre): N 20–24 kg, P2O5 16–20 kg, K2O 8–12 kg, plus farmyard manure. Avoid excess nitrogen, which increases blast and lodging.",
+    "seed_rate": "Transplanted: 3–4 kg nursery seed per acre. Direct-seeded: 6–8 kg per acre.",
+    "spacing": "Transplanted: 22.5–30 cm between rows and 10–15 cm between plants. Direct-seeded: 22.5 cm rows.",
+    "varieties": ["GPU-28 / GPU-48 (Karnataka, Tamil Nadu)", "ML-365 (high yielding, blast tolerant)", "Indaf-9 / Indaf-5 (Karnataka irrigated)", "VL Mandua varieties (hilly areas)", "Local landraces for low-input rainfed conditions"],
+    "stages": [
+      {"name": "Land preparation & nursery", "start_day": -12, "end_day": -1, "tasks": [
+        {"title": "Prepare fine tilth and raise nursery (or plan direct sowing)", "category": "land_preparation", "offset_days": -8, "description": "Ragi seed is tiny — a firm, fine seedbed gives better germination."},
+        {"title": "Mix farmyard manure and treat seed", "category": "nutrient", "offset_days": -2, "description": "Add well-rotted manure and treat seed as per label before sowing."}
+      ]},
+      {"name": "Sowing & germination", "start_day": 0, "end_day": 10, "tasks": [
+        {"title": "Sow nursery or direct-seed on well-drained soil", "category": "sowing", "offset_days": 0, "description": "Sow shallow (1–2 cm). Irrigate lightly if the soil is dry."},
+        {"title": "Thin seedlings and fill gaps", "category": "general", "offset_days": 8, "description": "Thin dense patches after emergence and replant gaps within 10 days."}
+      ]},
+      {"name": "Transplanting & establishment", "start_day": 11, "end_day": 30, "tasks": [
+        {"title": "Transplant 15–20 day old seedlings in rows", "category": "sowing", "offset_days": 16, "description": "Plant 2–3 seedlings per hill at 22.5–30 × 10–15 cm. Skip if direct-seeded."},
+        {"title": "First weeding and light top-dress of nitrogen", "category": "weed", "offset_days": 25, "description": "Ragi grows slowly at first; remove weeds early and apply a light nitrogen dose."}
+      ]},
+      {"name": "Tillering", "start_day": 31, "end_day": 50, "tasks": [
+        {"title": "Earth up and top-dress the remaining nitrogen", "category": "nutrient", "offset_days": 38, "description": "Apply nitrogen in moist soil and earth up to support roots."},
+        {"title": "Scout for blast lesions and stem borer", "category": "disease", "offset_days": 43, "description": "Check leaf blades for spindle-shaped grey lesions and dead hearts."}
+      ]},
+      {"name": "Flowering & grain filling", "start_day": 51, "end_day": 85, "tasks": [
+        {"title": "Protect the crop from moisture stress at flowering", "category": "irrigation", "offset_days": 58, "description": "Give a protective irrigation if the soil is dry at flowering or grain filling."},
+        {"title": "Watch for finger millet blast and aphids", "category": "disease", "offset_days": 66, "description": "Neck and finger blast appear in humid weather. Record severity and ask your KVK before spraying."}
+      ]},
+      {"name": "Harvest & storage", "start_day": 86, "end_day": 112, "tasks": [
+        {"title": "Harvest earheads when they turn brown", "category": "harvest", "offset_days": 96, "description": "Harvest mature earheads in dry weather, usually 100–120 days after sowing."},
+        {"title": "Dry grains thoroughly and store in moisture-proof bins", "category": "post_harvest", "offset_days": 101, "description": "Ragi stores very well when dried to 12% moisture or below."},
+        {"title": "Check market rates and plan sale", "category": "market", "offset_days": 105, "description": "Ragi prices in Karnataka and Tamil Nadu mandis vary by variety and quality."}
+      ]}
+    ],
+    "guide": {
+      "introduction": "Ragi (finger millet) is a climate-resilient, nutrient-rich cereal widely grown in Karnataka, Tamil Nadu and hilly regions. It tolerates dry spells and poor red soils better than most cereals, making it a strong choice for rainfed and low-water farming.",
+      "suitable_varieties": "Popular choices include GPU-28, GPU-48, ML-365 (blast tolerant) and Indaf types for irrigated conditions. Hilly areas have local VL Mandua varieties. Ask your KVK which variety suits your rainfall pattern and sowing date.",
+      "soil_preparation": "Ragi does well on red loam, sandy loam and loamy soils with pH 5.0–7.5. It also tolerates slightly acidic soils. Incorporate well-rotted farmyard manure and prepare a firm, fine seedbed.",
+      "land_preparation": "Plough twice and harrow to break clods, then level. On slopes, form broad beds or contour furrows to conserve rain water and reduce soil loss.",
+      "seed_selection": "Use certified seed from the state seed corporation or KVK. Ragi seed is very small, so handle it carefully and check for a current germination test date. Do not use seed stored in damp conditions.",
+      "seed_treatment": "Treat seed with a recommended bio-fungicide or fungicide as per label, especially where blast has occurred before. Carbendazim-based treatments are commonly used, but always follow the product label or KVK advice.",
+      "sowing_method": "Transplanting gives the best yields: raise a nursery and plant 15–20 day old seedlings. Direct seeding on well-prepared moist soil is possible but needs more seed and careful early weeding.",
+      "spacing": "Transplanted: 22.5–30 cm between rows and 10–15 cm between plants. Direct-seeded: 22.5 cm rows. Wider spacing in fertile irrigated fields reduces blast and lodging.",
+      "irrigation_schedule": "Ragi is mostly rainfed and usually needs only 2–3 protective irrigations: after transplanting, at flowering and at grain filling. Avoid heavy irrigation, which encourages lodging and blast.",
+      "nutrient_management": "Apply farmyard manure plus a modest NPK dose — typical per acre: N 20–24 kg, P2O5 16–20 kg, K2O 8–12 kg. Excess nitrogen makes the crop lush and prone to blast and lodging.",
+      "fertilizer_guidance": "Apply full phosphorus and potassium and half the nitrogen at sowing or transplanting. Top-dress the remaining nitrogen at 25–30 days after transplanting, in moist soil. Skip top-dressing if the crop is already lush.",
+      "weed_management": "Ragi seedlings grow slowly in the first 3–4 weeks and are easily smothered by weeds. Do two weedings — one at 20–25 days and another at 35–40 days — and earth up at the second weeding.",
+      "pest_management": "Stem borer, earhead bug, aphids and leaf-eating caterpillars are occasional pests. Monitor with light traps, remove affected shoots, and conserve natural enemies. Use recommended products only when damage crosses local thresholds and always per label.",
+      "disease_prevention": "Blast (leaf, neck and finger blast) is the most important disease, especially in humid weather with high nitrogen. Grow resistant varieties like ML-365, treat seed, avoid excess nitrogen and dense planting, and remove infected crop residue.",
+      "growth_stages": "Nursery (0–20 days) → transplanting and establishment (15–30 days after sowing) → tillering (30–50 days) → flowering (55–75 days) → grain filling (75–95 days) → maturity and harvest (100–120 days).",
+      "harvesting_methods": "Harvest earheads when they turn brown and grains are hard. Cut earheads with a sickle in dry weather, then cut the straw separately for fodder. Avoid delays that cause shattering in the field.",
+      "post_harvest_handling": "Dry the earheads in the sun and thresh by beating or with a small thresher. Clean the grain and dry it to about 12% moisture. Ragi stores very well, which gives you flexibility in selling.",
+      "storage": "Store dry ragi in clean, dry gunny or hermetic bags in a ventilated room. Well-dried ragi keeps for a year or more with minimal insect damage. Check for rodents and moisture every month.",
+      "selling_guidance": "Ragi has steady demand from households, flour mills and health-food buyers, with mandis in Karnataka and Tamil Nadu as the main reference markets. Clean, well-dried grain gets a better price. Since ragi stores well, you can compare prices over a few weeks instead of selling in a hurry."
+    }
+  },
+  {
+    "slug": "chickpea",
+    "name": "Chickpea (Bengal Gram)",
+    "local_names": ["Chana", "Kabuli Chana", "Senagalu", "Harbhara"],
+    "category": "Pulse",
+    "commodity": "Bengal Gram",
+    "default_variety": "Desi",
+    "image": "/images/crops/chickpea.jpg",
+    "description": "A cool-season pulse that fixes nitrogen and thrives on residual soil moisture. Desi and Kabuli types serve dal, besan and whole-grain markets.",
+    "soil_types": ["clay", "clay_loam", "loamy", "black", "sandy_loam"],
+    "ph_min": 6.0, "ph_max": 8.0,
+    "temp_min_c": 15, "temp_max_c": 30,
+    "rainfall_min_mm": 300, "rainfall_max_mm": 500,
+    "water_requirement": "low",
+    "irrigation_critical": ["Flowering", "Pod formation"],
+    "duration_min_days": 90, "duration_max_days": 120,
+    "seasons": ["rabi"],
+    "sowing_window": "October–November (after monsoon rains stop)",
+    "harvest_window": "February–March",
+    "input_cost_min": 9000, "input_cost_max": 15000,
+    "yield_min": 6, "yield_max": 9,
+    "yield_note": "Desi chickpea in quintals per acre under timely sowing and good management.",
+    "risks": ["Pod borer (Helicoverpa) can damage 30–50% of pods if ignored", "Wilt and dry root rot in warm, waterlogged or drought-stressed patches", "Late sowing runs into March heat and shrivelled grain"],
+    "states": ["Madhya Pradesh", "Maharashtra", "Rajasthan", "Uttar Pradesh", "Karnataka", "Gujarat", "Andhra Pradesh", "Telangana", "Chhattisgarh", "Jharkhand"],
+    "npk_note": "Typical guidance (per acre): N 8–10 kg (starter dose), P2O5 16–20 kg, K2O 8–10 kg, plus Rhizobium and PSB seed treatment. Being a pulse, it fixes its own nitrogen; avoid heavy nitrogen.",
+    "seed_rate": "Desi: 12–16 kg per acre. Kabuli: 16–20 kg per acre (larger seed).",
+    "spacing": "30 cm between rows and 10 cm between plants; about 2–3 cm sowing depth.",
+    "varieties": ["JG-11 / JG-14 (central India, early)", "Vijay / Vishwas (wilt resistant)", "Pusa-256 / Pusa-372 (north India)", "JAKI-9218 (Kabuli, Madhya Pradesh)", "Annigeri-1 / BGD-103 (Karnataka)"],
+    "stages": [
+      {"name": "Land preparation & seed treatment", "start_day": -10, "end_day": -1, "tasks": [
+        {"title": "Plough once and harrow to conserve moisture", "category": "land_preparation", "offset_days": -7, "description": "Chickpea mostly grows on residual soil moisture. Avoid deep ploughing that dries the profile."},
+        {"title": "Treat seed with biofertilisers and bio-fungicide as per label", "category": "sowing", "offset_days": -2, "description": "Rhizobium + PSB culture and Trichoderma treatment help nodulation and wilt control."}
+      ]},
+      {"name": "Sowing & germination", "start_day": 0, "end_day": 12, "tasks": [
+        {"title": "Sow with a seed drill at 30 × 10 cm", "category": "sowing", "offset_days": 0, "description": "Sow by early November while soil moisture is still available."},
+        {"title": "Give a light irrigation if the soil is very dry", "category": "irrigation", "offset_days": 3, "description": "Avoid heavy irrigation — chickpea dislikes wet feet."}
+      ]},
+      {"name": "Vegetative growth", "start_day": 13, "end_day": 40, "tasks": [
+        {"title": "First weeding and nipping at 30–35 days (if recommended for your area)", "category": "weed", "offset_days": 30, "description": "Remove weeds early. Nipping is optional and suits some varieties only — ask your KVK."},
+        {"title": "Monitor for cutworm and wilt patches", "category": "pest", "offset_days": 34, "description": "Look for cut seedlings overnight and wilting plants in patches."}
+      ]},
+      {"name": "Flowering & pod formation", "start_day": 41, "end_day": 75, "tasks": [
+        {"title": "Irrigate lightly at flowering and pod formation if water is available", "category": "irrigation", "offset_days": 48, "description": "One protective irrigation at pod formation can improve yield; do not flood the field."},
+        {"title": "Scout for pod borer — inspect flowers and pods weekly", "category": "pest", "offset_days": 55, "description": "Look for bored pods, frass and larvae. Early detection saves the crop."},
+        {"title": "Watch for wilt and dry root rot patches", "category": "disease", "offset_days": 62, "description": "Remove wilted plants and avoid carrying soil between fields."}
+      ]},
+      {"name": "Pod filling & maturity", "start_day": 76, "end_day": 100, "tasks": [
+        {"title": "Check for pod borer and rust pustules", "category": "pest", "offset_days": 82, "description": "Continue weekly scouting; rust appears as brown powdery pustules on leaves."},
+        {"title": "Stop irrigation and prepare for harvest when leaves yellow", "category": "harvest", "offset_days": 92, "description": "Plants shed leaves and pods turn brown at maturity."}
+      ]},
+      {"name": "Harvest & marketing", "start_day": 101, "end_day": 118, "tasks": [
+        {"title": "Harvest in the early morning when 80% pods turn brown", "category": "harvest", "offset_days": 100, "description": "Pull or cut plants early morning to reduce pod shattering."},
+        {"title": "Sun-dry, thresh and clean the seed", "category": "post_harvest", "offset_days": 105, "description": "Dry to 10–12% moisture and remove split or discoloured grains."},
+        {"title": "Compare mandi prices before selling", "category": "market", "offset_days": 108, "description": "Kabuli and desi types have different markets — check rates for your type."}
+      ]}
+    ],
+    "guide": {
+      "introduction": "Chickpea (Bengal gram) is an important rabi pulse that fixes its own nitrogen and grows largely on residual soil moisture. It needs little water, making it a good choice for rainfed and low-irrigation land after the monsoon.",
+      "suitable_varieties": "Desi types: JG-11, JG-14, Vijay, Vishwas, Pusa-256 and Annigeri-1. Kabuli types: JAKI-9218 and similar bold-seeded varieties. Choose a variety with wilt resistance and a duration that fits your sowing date.",
+      "soil_preparation": "Chickpea suits clay, clay loam, loamy, black and sandy loam soils with pH 6.0–8.0. It tolerates slightly alkaline soils. Avoid fields that stay waterlogged.",
+      "land_preparation": "One ploughing followed by harrowing conserves moisture. Do not over-till. If the previous crop was paddy, allow the field to dry to workable moisture before sowing.",
+      "seed_selection": "Use certified seed of a recommended variety. Graded seed (uniform bold grains) germinates better. Kabuli seed costs more, so confirm market demand before investing.",
+      "seed_treatment": "Treat seed with Rhizobium and phosphate-solubilising bacteria as per label and a bio-fungicide such as Trichoderma against seed and soil-borne diseases. This is cheap and reduces wilt risk.",
+      "sowing_method": "Sow behind a seed drill or with a desi plough at 2–3 cm depth when maximum temperature falls below 30°C, usually in late October to early November. Deep sowing reduces germination.",
+      "spacing": "30 cm between rows and 10 cm between plants. Avoid dense stands, which increase humidity and wilt in the canopy.",
+      "irrigation_schedule": "Mostly rainfed on residual moisture. If water is available, give one light protective irrigation at flowering or pod formation and avoid heavy irrigation at all stages. Never flood the field.",
+      "nutrient_management": "Being a pulse, chickpea needs only a starter nitrogen dose. Typical per acre: N 8–10 kg, P2O5 16–20 kg and K2O 8–10 kg, plus biofertilisers. Add sulphur where soils are low in it, based on a soil test.",
+      "fertilizer_guidance": "Place the full dose of phosphorus and potassium and the small nitrogen dose at sowing with the seed drill, keeping fertiliser a few cm away from seed. Biofertiliser seed treatment is more important than extra urea.",
+      "weed_management": "Weed at 25–35 days after sowing; chickpea is a poor competitor early on. Hand-weeding or a recommended herbicide per label works. Avoid late weeding that damages flowers.",
+      "pest_management": "Pod borer (Helicoverpa) is the biggest threat. Scout weekly from flowering, install pheromone traps, collect larvae and damaged pods by hand in small plots, and conserve birds and parasitic wasps. If chemical control is needed, use only a recommended product at the label dose and respect the waiting period.",
+      "disease_prevention": "Wilt, dry root rot, collar rot, Ascochyta blight and rust are common. Use resistant varieties, treated seed, avoid waterlogging and excess nitrogen, follow a 3-year rotation with cereals, and remove diseased plants early.",
+      "growth_stages": "Germination (0–12 days) → vegetative growth (15–40 days) → flowering (45–65 days) → pod formation and filling (65–95 days) → maturity (95–110 days) → harvest (100–118 days).",
+      "harvesting_methods": "Harvest when leaves yellow and 80% of pods turn brown. Pull plants in the early morning to reduce shattering, stack them to dry for a few days, then thresh with a thresher or by gentle beating.",
+      "post_harvest_handling": "Clean and grade the grain. Kabuli types need careful handling to avoid split grains. Dry to 10–12% moisture and store in clean bags. Discoloured or pest-damaged grain fetches a lower price.",
+      "storage": "Store in dry, ventilated bags on pallets. Check for bruchids (storage beetles) every two weeks; sun-dry or use hermetic bags if insects appear. Never store grain above 12% moisture.",
+      "selling_guidance": "Compare prices for desi and Kabuli types separately at nearby mandis. Farmers who hold clean, graded grain with safe moisture often get a premium. Watch price trends and arrivals before deciding the sale date."
+    }
+  },
+  {
+    "slug": "green_gram",
+    "name": "Green Gram (Moong)",
+    "local_names": ["Moong", "Mung", "Pesalu", "Pasipayir"],
+    "category": "Pulse",
+    "commodity": "Green Gram",
+    "default_variety": "Whole",
+    "image": "/images/crops/green_gram.jpg",
+    "description": "A short-duration pulse that fits between two main crops and improves soil nitrogen. Ideal for summer and rainfed windows.",
+    "soil_types": ["loamy", "sandy_loam", "clay_loam", "black", "red"],
+    "ph_min": 6.0, "ph_max": 7.5,
+    "temp_min_c": 25, "temp_max_c": 36,
+    "rainfall_min_mm": 300, "rainfall_max_mm": 500,
+    "water_requirement": "low",
+    "irrigation_critical": ["Flowering", "Pod setting"],
+    "duration_min_days": 60, "duration_max_days": 75,
+    "seasons": ["kharif", "zaid"],
+    "sowing_window": "June–July (kharif); March–April (zaid/summer)",
+    "harvest_window": "August–September (kharif); May–June (zaid)",
+    "input_cost_min": 6000, "input_cost_max": 10000,
+    "yield_min": 4, "yield_max": 6,
+    "yield_note": "Green gram in quintals per acre with timely sowing and one or two protective irrigations.",
+    "risks": ["Yellow mosaic virus spread by whitefly", "Pod borer and thrips in flowering", "Heavy rain at maturity spoils pods and reduces seed quality"],
+    "states": ["Rajasthan", "Madhya Pradesh", "Maharashtra", "Karnataka", "Gujarat", "Uttar Pradesh", "Telangana", "Andhra Pradesh", "Tamil Nadu", "Odisha", "Bihar", "Haryana"],
+    "npk_note": "Typical guidance (per acre): N 8–10 kg, P2O5 16–20 kg, K2O 8–10 kg, with Rhizobium and PSB seed treatment. Excess nitrogen reduces nodulation and pod set.",
+    "seed_rate": "Kharif: 8–10 kg per acre. Zaid/summer: 10–12 kg per acre. Use bold, graded seed.",
+    "spacing": "Kharif: 30 × 10 cm. Summer/zaid: 30 × 7–10 cm.",
+    "varieties": ["IPM 02-3 / IPM 205-7 (mosaic tolerant options)", "MH-421 / MH-318 (Punjab, Haryana, Rajasthan)", "Pusa Vishal / Pusa Ratna", "SML-668 / SML-1827 (Punjab, timely sown)", "Local improved types recommended by your KVK"],
+    "stages": [
+      {"name": "Land preparation & seed treatment", "start_day": -7, "end_day": -1, "tasks": [
+        {"title": "Prepare a fine, well-drained seedbed", "category": "land_preparation", "offset_days": -4, "description": "One harrowing is usually enough after a rabi crop. Avoid waterlogging."},
+        {"title": "Treat seed with Rhizobium and PSB biofertilisers", "category": "sowing", "offset_days": -1, "description": "Biofertiliser treatment improves nodulation and saves nitrogen."}
+      ]},
+      {"name": "Sowing & germination", "start_day": 0, "end_day": 8, "tasks": [
+        {"title": "Sow 8–12 kg seed per acre in lines", "category": "sowing", "offset_days": 0, "description": "Sow at 3–4 cm depth with 30 cm row spacing. Irrigate immediately in summer season."},
+        {"title": "Fill gaps and give light irrigation if dry", "category": "general", "offset_days": 5, "description": "Keep the young crop free from moisture stress."}
+      ]},
+      {"name": "Vegetative growth & flowering", "start_day": 9, "end_day": 35, "tasks": [
+        {"title": "First weeding at 15–20 days", "category": "weed", "offset_days": 18, "description": "Green gram is short duration — early weeding matters."},
+        {"title": "Scout for whitefly and yellow mosaic virus", "category": "pest", "offset_days": 24, "description": "Look under leaves for whiteflies and for bright yellow patches on leaves. Infected plants cannot be cured — remove them early."},
+        {"title": "Irrigate at flowering and pod setting if the soil is dry", "category": "irrigation", "offset_days": 28, "description": "One or two irrigations at flowering and pod filling are enough."}
+      ]},
+      {"name": "Pod filling & maturity", "start_day": 36, "end_day": 55, "tasks": [
+        {"title": "Scout for pod borer and thrips", "category": "pest", "offset_days": 40, "description": "Inspect flowers and pods weekly; thrips cause upward curling of leaves and silvery patches."},
+        {"title": "Pick mature pods in 2–3 pickings for vegetable sale", "category": "harvest", "offset_days": 48, "description": "For green pods as vegetables, pick at 2–3 day intervals and sell fresh."}
+      ]},
+      {"name": "Harvest & marketing", "start_day": 56, "end_day": 70, "tasks": [
+        {"title": "Harvest when 70–80% pods turn black-brown", "category": "harvest", "offset_days": 58, "description": "Harvest early morning to minimise shattering. A second picking may be needed."},
+        {"title": "Sun-dry, thresh and store at safe moisture", "category": "post_harvest", "offset_days": 62, "description": "Dry to 10–12% moisture, clean and grade the seed."},
+        {"title": "Check current mandi prices and sell", "category": "market", "offset_days": 65, "description": "Whole moong prices vary by variety and quality — compare mandis before selling."}
+      ]}
+    ],
+    "guide": {
+      "introduction": "Green gram (moong) is a short-duration pulse that fits neatly between two main crops and adds nitrogen to the soil. It needs modest water and gives quick returns in 60–75 days.",
+      "suitable_varieties": "IPM 02-3, MH-421, MH-318, Pusa Vishal, Pusa Ratna, SML-668 and SML-1827 are commonly grown. Pick a variety recommended for your state and season, preferably with tolerance to yellow mosaic virus where whitefly is common.",
+      "soil_preparation": "Green gram suits loamy, sandy loam, clay loam, black and red soils with pH 6.0–7.5. Well-drained fields are essential — it cannot tolerate waterlogging.",
+      "land_preparation": "One harrowing is usually enough after a rabi harvest. Prepare a fine seedbed free of clods. In summer, irrigate the field once before sowing and sow at workable moisture.",
+      "seed_selection": "Use bold, graded certified seed. For summer, increase seed rate slightly. Do not use old seed stored in humid conditions — test germination if in doubt.",
+      "seed_treatment": "Treat seed with Rhizobium and phosphate-solubilising bacteria as per label. Where whitefly-transmitted virus is common, ask your KVK about resistant varieties rather than relying on sprays alone.",
+      "sowing_method": "Sow in lines 30 cm apart at 3–4 cm depth. Kharif sowing depends on rains; in summer, sow in March–April and irrigate immediately. Avoid sowing in heavy rain.",
+      "spacing": "30 cm between rows; 10 cm between plants in kharif and 7–10 cm in summer crops. A slightly denser stand in summer compensates for shorter plants.",
+      "irrigation_schedule": "Green gram is mostly rainfed in kharif. In summer it needs 3–5 irrigations: at sowing, 20–25 days, flowering and pod filling. Avoid irrigation during heavy rain and stop before maturity.",
+      "nutrient_management": "Apply a small starter dose of nitrogen with full phosphorus and potassium — typical per acre: N 8–10 kg, P2O5 16–20 kg, K2O 8–10 kg. Biofertiliser seed treatment is essential for nodulation.",
+      "fertilizer_guidance": "Place the full dose of fertiliser at sowing 3–5 cm below and away from seed, or broadcast and mix before sowing. There is usually no need for nitrogen top-dressing.",
+      "weed_management": "Do one hand-weeding at 15–20 days and a second if needed at 30 days. Early weeds cost more yield in this short-duration crop than in long-duration cereals.",
+      "pest_management": "Whitefly (which spreads yellow mosaic virus), thrips, jassids and pod borer are the key pests. Use resistant varieties, yellow sticky traps for whitefly, pheromone traps for pod borer, and conserve ladybird beetles. For yellow mosaic, remove infected plants early — sprays cannot cure the virus.",
+      "disease_prevention": "Yellow mosaic virus, powdery mildew, anthracnose and leaf spot occur in humid conditions. Use tolerant varieties, clean seed, crop rotation and avoid dense sowing. Remove virus-infected plants as soon as they appear.",
+      "growth_stages": "Germination (0–7 days) → vegetative growth (10–25 days) → flowering (25–35 days) → pod formation and filling (35–50 days) → maturity (55–65 days). Harvest usually falls 60–70 days after sowing.",
+      "harvesting_methods": "Harvest when 70–80% of pods turn black-brown. Pick pods in the early morning in two or three rounds to reduce shattering. For vegetable sale, pick green pods every 2–3 days.",
+      "post_harvest_handling": "Sun-dry the pods, thresh gently, and clean the seed. Dry to 10–12% moisture. Damaged seed splits and loses germination, so avoid harsh threshing.",
+      "storage": "Store in clean bags with a gap from the wall, or use hermetic bags to prevent bruchid damage. Green gram is prone to storage beetles — inspect every two weeks and sun-dry if needed.",
+      "selling_guidance": "Whole moong, split dal and sprouting-quality seed are different markets. Clean, bold, insect-free grain gets the best rate. Check mandis in Rajasthan, Madhya Pradesh, Maharashtra and your state before selling."
+    }
+  }
+]
