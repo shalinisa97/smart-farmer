@@ -15,7 +15,43 @@ An end-to-end, farmer-first decision-support web app: pick a crop, follow a stag
 | **API health** | http://127.0.0.1:8000/api/health |
 | **API docs (Swagger)** | http://127.0.0.1:8000/docs |
 
-The FastAPI backend serves the production build (`frontend/dist`) and the API on the same origin, so only one process is needed. There is **no public internet URL** — the site runs on this machine only.
+The FastAPI backend serves the production build (`frontend/dist`) and the API on the same origin, so only one process is needed. The site runs on this machine; see **Deploy** below for the public link and permanent hosting.
+
+---
+
+## Deploy
+
+The repo is at **https://github.com/shalinisa97/smart-farmer** and already contains everything needed for a single-service deploy: the prebuilt React app (`frontend/dist` is committed), the FastAPI backend, `render.yaml` and a `Dockerfile`.
+
+**On first boot the backend creates and seeds its own database** (~10 seconds: crop catalogue, demo market dataset, demo farmer). No manual migration step is needed. `DATA_GOV_API_KEY` and `LLM_API_KEY` are optional — without them the app uses the clearly-labelled demonstration market data and the retrieval-engine assistant.
+
+### Option A — Render Blueprint (free, recommended)
+
+1. Sign in at https://dashboard.render.com (connect the GitHub account that owns `shalinisa97/smart-farmer`).
+2. Choose **New → Blueprint**, connect the `shalinisa97/smart-farmer` repository and click **Deploy Blueprint**.
+3. Render reads `render.yaml`: one free Python web service (`smart-farmer`, region Singapore), build `pip install -r backend/requirements.txt`, start `uvicorn backend.main:app --host 0.0.0.0 --port $PORT`, health check `/api/health`, auto-deploy on every push to `main`.
+4. When prompted (or later under **Environment**), set `DATA_GOV_API_KEY` and `LLM_API_KEY` only if you want live mandi prices / LLM phrasing; leave them empty to use the labelled fallbacks. `SECRET_KEY` is generated automatically.
+5. Open the service's `onrender.com` URL and sign in with the demo account.
+
+Notes: the Render free plan spins down after idle time and wakes on the next request; the local SQLite database is ephemeral on Render and resets to the seeded state whenever the service is redeployed or restarted.
+
+### Option B — Docker (any container host)
+
+```powershell
+docker build -t smart-farmer .
+docker run -p 8000:8000 -e PORT=8000 -e SECRET_KEY=change-me smart-farmer
+# http://127.0.0.1:8000
+```
+
+Works on Railway, Fly.io, Koyeb, Google Cloud Run and any other host that runs a Dockerfile. Pass `-e DATABASE_URL=...` to attach an external database if you need data to persist.
+
+### Option C — Any Python host
+
+Run `pip install -r backend/requirements.txt` then `uvicorn backend.main:app --host 0.0.0.0 --port $PORT` from the repo root.
+
+### Optional: temporary public link without hosting
+
+A Cloudflare quick tunnel can expose the local server for a demo: `cloudflared tunnel --url http://127.0.0.1:8000 --protocol http2` (the URL is printed at startup). It is ephemeral and only reachable while the local server and tunnel are running, so use Render or Docker for a lasting link.
 
 ---
 
